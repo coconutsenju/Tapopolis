@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+ <defs>
+  <linearGradient id="wall" x2=".3" y2="1"><stop stop-color="#a8bac0"/><stop offset=".5" stop-color="#536e80"/><stop offset="1" stop-color="#263c51"/></linearGradient>
+  <linearGradient id="side" x2="1" y2="1"><stop stop-color="#607c91"/><stop offset="1" stop-color="#15283b"/></linearGradient>
+  <linearGradient id="roof" x2=".2" y2="1"><stop stop-color="#93b6c9"/><stop offset=".5" stop-color="#385c79"/><stop offset="1" stop-color="#172f49"/></linearGradient>
+  <linearGradient id="gold" x2=".6" y2="1"><stop stop-color="#fff0b8"/><stop offset=".28" stop-color="#d7ab4e"/><stop offset=".6" stop-color="#8e6026"/><stop offset=".82" stop-color="#f0cd79"/><stop offset="1" stop-color="#98632a"/></linearGradient>
+  <linearGradient id="floor" x2=".2" y2="1"><stop stop-color="#65727c"/><stop offset="1" stop-color="#263e50"/></linearGradient>
+  <linearGradient id="door" x2="0" y2="1"><stop stop-color="#697f8e"/><stop offset="1" stop-color="#324d65"/></linearGradient>
+  <linearGradient id="car" x2=".3" y2="1"><stop stop-color="#fff2b1"/><stop offset=".35" stop-color="#e9af3d"/><stop offset=".65" stop-color="#a36c1f"/><stop offset="1" stop-color="#f2cc76"/></linearGradient>
+  <linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#89b8cf"/><stop offset=".35" stop-color="#2d546e"/><stop offset="1" stop-color="#081829"/></linearGradient>
+  <radialGradient id="inside"><stop stop-color="#33526a"/><stop offset="1" stop-color="#071626"/></radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="6"/></filter>
+ </defs>
+ <!-- Own model: concrete plinth, side wall, pitched roof, raised roller door,
+      service light and a gold car. All faces are drawn in the same camera. -->
+ <ellipse cx="182" cy="309" rx="141" ry="23" fill="#000" opacity=".35" filter="url(#shadow)"/>
+ <path d="M28 269 222 241 338 284 143 332Z" fill="url(#floor)" stroke="#78909b" stroke-width="2"/>
+ <path d="M28 269V280L143 343 338 294V284L143 332Z" fill="#182c3d"/>
+ <path d="M143 332 338 284V294L143 343Z" fill="#8a672d"/>
+ <path d="M49 135 233 95 313 126V267L129 307 49 273Z" fill="url(#side)"/>
+ <path d="M49 135 129 169V307L49 273Z" fill="url(#side)" stroke="#7890a0" stroke-width="2"/>
+ <path d="M129 169 220 106 313 126V267L129 307Z" fill="url(#wall)"/>
+ <path d="M40 137 135 71 220 106 129 172Z" fill="url(#roof)" stroke="#cbd4ca" stroke-width="2"/>
+ <path d="M135 71 231 49 326 114 220 137Z" fill="url(#roof)" stroke="#7494ab" stroke-width="2"/>
+ <path d="M135 71 231 49 236 54 140 78Z" fill="url(#gold)"/>
+ <path d="M40 137 129 172 220 137 326 114V122L220 145 129 180 40 144Z" fill="url(#gold)"/>
+ <g stroke="#91b0c2" stroke-width="1.5" opacity=".48">
+  <path d="M151 79 246 57M168 90 262 69M187 101 280 80M203 112 297 92M220 123 313 104"/>
+  <path d="M57 130 146 79M76 137 166 87M96 145 186 95M114 153 204 103"/>
+ </g>
+ <path d="M151 187 291 158V266L151 295Z" fill="url(#inside)" stroke="#0c1f30" stroke-width="5"/>
+ <path d="M157 277 291 250V266L151 295Z" fill="#718084" opacity=".55"/>
+ <path d="M147 185 156 183V295L147 297Z" fill="url(#gold)"/>
+ <path d="M291 155 299 153V271L291 273Z" fill="url(#gold)"/>
+ <path d="M148 178 299 147V159L148 190Z" fill="url(#gold)"/>
+ <path d="M158 190 288 164V194L158 220Z" fill="url(#door)" stroke="#adc4cd" stroke-width="1"/>
+ <g stroke="#a6bcc6" stroke-width="1.3" opacity=".65"><path d="M158 196 288 170M158 204 288 178M158 212 288 186"/></g>
+ <path d="M168 163 194 158V166L168 171Z" fill="#d4eafa" stroke="#ba8d3a" stroke-width="3"/>
+ <path d="M63 166 112 187V220L63 199Z" fill="url(#glass)" stroke="#c79f51" stroke-width="3"/>
+ <path d="M88 178V211M63 182 111 203" fill="none" stroke="#b0c1c6" stroke-width="2"/>
+ <g opacity=".4" stroke="#b3c3c8" stroke-width="1"><path d="M54 231 121 258M54 249 121 276M138 284 146 282M302 238 309 237"/></g>
+ <!-- Car is parked facing the opening; wheels remain below its body. -->
+ <ellipse cx="225" cy="280" rx="54" ry="12" fill="#030c15" opacity=".75"/>
+ <path d="M176 250 191 229 247 217 272 237 274 270 188 289 174 278Z" fill="url(#car)" stroke="#805924" stroke-width="2"/>
+ <path d="M190 250 202 230 244 223 262 236 259 248 202 260Z" fill="url(#glass)" stroke="#efd99d" stroke-width="2"/>
+ <path d="M202 230 209 248 259 238" fill="none" stroke="#86a8b9" stroke-width="1.5"/>
+ <path d="M186 261 273 244 274 270 188 289Z" fill="url(#car)"/>
+ <path d="M192 273 268 258 269 272 193 287Z" fill="#203341" stroke="#9e7d42"/>
+ <path d="M193 269 207 266V273L193 276ZM253 257 268 254V261L253 264Z" fill="#eef5db" stroke="#fff5c6"/>
+ <path d="M215 269 246 263V274L215 280Z" fill="#132a38"/>
+ <g stroke="#7895a1" stroke-width="1"><path d="M216 272 246 266M216 276 246 270"/></g>
+ <path d="M192 283 270 267" stroke="#e8c378" stroke-width="2"/>
+ <path d="M175 264 181 267V280L175 277ZM272 251 278 253V267L273 272Z" fill="#101d2a" stroke="#4d606d" stroke-width="2"/>
+ <path d="M149 317 188 308M276 289 315 280" stroke="#d6ba72" stroke-width="3"/>
+</svg>

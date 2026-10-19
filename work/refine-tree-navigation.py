@@ -1,0 +1,11 @@
+from pathlib import Path
+p=Path('src/city-tree.ts');s=p.read_text(encoding='utf-8')
+s=s.replace('data-tree-next>Следующее усиление','data-tree-next>Ближайшее усиление')
+s=s.replace("??this.nodes.find(n=>canBuySkill(this.current,n.id,this.permanent));if(n)this.focusNode(n.id);", "??this.nextReachable();if(n)this.focusNode(n.id);")
+s=s.replace("nodes.find(n=>chapterUnlocked(this.current,n)||levels[n.id]>0)", "nodes.filter(n=>prerequisites(this.current,n,this.permanent)&&levels[n.id]<n.max).sort((a,b)=>skillCost(this.current,a.id,this.permanent).cmp(skillCost(this.current,b.id,this.permanent)))[0]??nodes.find(n=>chapterUnlocked(this.current,n)||levels[n.id]>0)")
+s=s.replace(' private transform(){', " private nextReachable(){const levels=this.permanent?this.current.prestige.perks:this.current.skills;return this.nodes.filter(n=>(this.filterBranch==='all'||n.branch===Number(this.filterBranch))&&prerequisites(this.current,n,this.permanent)&&levels[n.id]<n.max&&!effectAtCap(this.current,n)).sort((a,b)=>skillCost(this.current,a.id,this.permanent).cmp(skillCost(this.current,b.id,this.permanent)))[0];}\n private transform(){")
+s=s.replace('<div class="node-prereqs">','<details class="node-prereqs" '+"${locked?'open':''}"+'><summary>Что нужно изучить</summary>')
+s=s.replace("}).join('')}</div><div class=\"inspector-purchases\">", "}).join('')}</details><div class=\"inspector-purchases\">")
+p.write_text(s,encoding='utf-8')
+p=Path('src/city-core.ts');s=p.read_text(encoding='utf-8').replace("?[1,1,1,2,1,2,4,.5]:[3,2,1", "?[1.3,1.2,1,2.3,1,2.8,5.5,.5]:[3,2,1");p.write_text(s,encoding='utf-8')
+p=Path('work/check-quality-economy.ts');s=p.read_text(encoding='utf-8').replace("const r=simulate(mode", "if(process.argv.includes('--auto')&&mode!=='automation')continue;const r=simulate(mode");p.write_text(s,encoding='utf-8')

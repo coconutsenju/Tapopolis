@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('src/city-core.ts');s=p.read_text(encoding='utf-8');s=s.replace('export function recommendedSkills(s:CityState,saving=false){',"export const ADVICE_WEIGHTS:Record<string,number[]>={precision:[4,1,1,1,2,2,1,.5],area:[1,4,2,1,1,2,1,.5],automation:[1.3,1.2,1,2.3,1,2.8,5.5,.5],balanced:[3,2,1,1,1,2,2,.5]};\nexport function recommendedSkills(s:CityState,saving=false){")
+a=s.index("const weights=s.logistics.doctrine===",s.index('export function recommendedSkills'));b=s.index(';',a);s=s[:a]+"const weights=ADVICE_WEIGHTS[s.logistics.doctrine]"+s[b:];p.write_text(s,encoding='utf-8')

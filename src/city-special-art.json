@@ -1,0 +1,42 @@
+{
+  "police": {
+    "image": "special-police-v1.webp",
+    "source": [
+      40,
+      18,
+      1720,
+      791
+    ],
+    "length": 4.6
+  },
+  "vip": {
+    "image": "special-vip-v1.webp",
+    "source": [
+      64,
+      64,
+      1692,
+      734
+    ],
+    "length": 4.8
+  },
+  "cash": {
+    "image": "special-cash-v1.webp",
+    "source": [
+      47,
+      19,
+      1839,
+      758
+    ],
+    "length": 6.2
+  },
+  "service": {
+    "image": "special-service-v1.webp",
+    "source": [
+      54,
+      17,
+      1815,
+      758
+    ],
+    "length": 6.2
+  }
+}

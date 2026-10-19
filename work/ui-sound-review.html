@@ -1,0 +1,21 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tapopolis · проверка звуков</title>
+<style>.sound-qa{position:fixed;bottom:0;left:0;right:0;z-index:99999;background:#182d38;border-top:1px solid #7894a1;padding:6px;color:#e0edf1;font:11px Arial;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sound-qa button{padding:5px;color:#172c36;background:#ead098;border-radius:5px}.sound-qa output{flex:1}.qa-ad{padding:26px;border-radius:20px;background:#243f4d;color:#e0edf1}.qa-ad button{margin:12px;padding:14px}</style>
+<div id="app"></div><div class="sound-qa"><b>ТЕСТ ЗВУКА · отдельное сохранение</b><button id="qa-ad-open">Реклама</button><button id="qa-save-fail">Отказ записи: выкл.</button><output id="qa-audio"></output></div>
+<dialog class="qa-ad" id="qa-ad"><h2>Тест рекламной паузы</h2><p>Все звуки остановлены.</p><button id="qa-ad-close">Закрыть рекламу</button></dialog>
+<script type="module">
+import {createCity,startRun} from '/src/city-core.ts';import {CITY_KEY} from '/src/city-storage.ts';
+if(location.port!=='5188')throw Error('Only isolated QA origin');
+const state=createCity();state.tutorial.enabled=false;state.runs=3;state.cash='1000';state.mapExperience[0]=23;state.logistics.peakLevel=state.logistics.districtPeaks[0]=5;
+if(new URL(location.href).searchParams.has('milestone')){startRun(state,0,5);state.run.elapsed=state.run.limit-200;state.run.mapXp=2;state.run.served=1;state.run.earned='12';}
+localStorage.setItem(CITY_KEY,JSON.stringify(state));localStorage.setItem('dream-city-sound','false');localStorage.removeItem('dream-city-ui-volume');
+let failure=false;const originalSet=Storage.prototype.setItem;Storage.prototype.setItem=function(key,value){if(failure&&key===CITY_KEY)throw Error('Тест: запись отклонена');return originalSet.call(this,key,value);};
+const output=document.querySelector('#qa-audio'),entries=[],active=new Set();let context;
+const names=d=>Math.abs(d-.095)<.005?'вкладка':Math.abs(d-.13)<.005?'старт':Math.abs(d-.36)<.005?'покупка':Math.abs(d-.65)<.005?'развитие':'вода';
+const paint=()=>{output.textContent='Последние: '+entries.slice(-6).join(' → ')+' | звучат: '+active.size+' | контекст: '+(context?.state??'не создан');};
+const NativeAudio=window.AudioContext;
+window.AudioContext=class extends NativeAudio{constructor(){super();context=this;this.addEventListener('statechange',paint);}createBufferSource(){const node=super.createBufferSource(),start=node.start.bind(node),stop=node.stop.bind(node);node.start=(...args)=>{entries.push(names(node.buffer.duration));active.add(node);paint();return start(...args);};node.stop=(...args)=>{active.delete(node);paint();return stop(...args);};node.addEventListener('ended',()=>{active.delete(node);paint();});return node;}};
+const callbacks=new Map();window.YaGames={init:async()=>({features:{LoadingAPI:{ready(){}},GameplayAPI:{start(){},stop(){}}},on:(name,fn)=>callbacks.set(name,[...(callbacks.get(name)||[]),fn])})};
+const emit=name=>{for(const fn of callbacks.get(name)||[])fn();};
+document.querySelector('#qa-ad-open').onclick=()=>{emit('game_api_pause');document.querySelector('#qa-ad').showModal();paint();};document.querySelector('#qa-ad-close').onclick=()=>{document.querySelector('#qa-ad').close();emit('game_api_resume');paint();};document.querySelector('#qa-save-fail').onclick=e=>{failure=!failure;e.target.textContent='Отказ записи: '+(failure?'вкл.':'выкл.');};
+const gameModule=await import('/src/city-main.ts');await gameModule.gameReady;paint();
+</script></html>

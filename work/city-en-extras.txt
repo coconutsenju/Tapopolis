@@ -1,0 +1,30 @@
+Назначение парка|Fleet Role
+Заверши попаданиями|Manually complete
+открыто навсегда|unlocked permanently
+Не удалось сохранить язык. Разреши хранение данных.|Could not save the language. Allow data storage for this game.
+Language / Язык|Language
+Разделы|Game Sections
+Опыт района|District Experience
+Городской транспорт. Накрывай транспорт кругом курсора. Стрелки двигают прицел, пробел выполняет работу.|City traffic. Cover vehicles with the cursor circle. Arrow keys move the cursor; Space performs work.
+Дерево развития. Перетаскивай поле и меняй масштаб.|Upgrade tree. Drag to pan and adjust the zoom.
+Максим — диспетчер|Maxim, your dispatcher
+Постоянные открытия · рекорд района 37|Permanent unlocks · district record 37
+Бонус в слоте 1|Bonus in slot 1
+Смотреть рекламу · ещё|Watch Ad · extra
+Реклама добавит ещё столько же.|Watch an ad to add the same amount again.
+Счётчик престижа|Prestige Counter
+Обучение и правила|Tutorial and Rules
+Логистическая сеть|Logistics Network
+Уже в кошельке. Реклама добавит ещё столько же.|Already in your wallet. Watching an ad adds the same amount again.
+Вернуться в город|Back to City
+Вид дерева|Tree View
+Направление дерева|Tree Branch
+Поиск улучшения|Search Upgrades
+Найти улучшение|Find an Upgrade
+Уменьшить|Zoom Out
+Увеличить|Zoom In
+Показать всё дерево|Show the Whole Tree
+Закрыть|Close
+Пауза|Pause
+Пропустить обучение|Skip Tutorial
+Обучение|Tutorial

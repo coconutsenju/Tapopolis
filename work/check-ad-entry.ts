@@ -1,0 +1,2 @@
+import {simulate} from './simulate-three-builds';import assert from 'node:assert/strict';import {createCity} from '../src/city-core';
+for(const mode of ['precision','area','automation'] as const){const r=simulate(mode,2,false,createCity(),45*60000,false,{advice:true});console.log(JSON.stringify({mode,minutes:r.wallMinutes,nodes:r.learned}));assert.ok(r.ready&&r.wallMinutes>=20&&r.wallMinutes<=30);}

@@ -1,0 +1,230 @@
+849|Replay Tutorial
+850|Industrial District
+851|INDUSTRY
+854|Skip
+855|Protocol
+856|Protocol learned. Equip it in an available slot.
+857|Protocols
+858|Network Protocols
+859|Protocols Strengthen Your Build
+860|This preset's protocols are saved automatically
+861|Durable freight: work ×2, payout ×4.
+864|Crew work: +
+865|Dispatcher Work
+866|Work per click:
+867|Three-way Work
+868|Work on heavy vehicles: +
+869|Assistant Work
+870|Automatic or triggered by hits.
+871|work
+872|work · radius
+873|work /
+875|crew work
+890|work every
+897|work on rail vehicles per rank
+903|work on industrial vehicles per rank
+917|work. Hold near this target until its gauge is full.
+921|Radius ×1.35 · click ×1.05 · three targets in the circle: work ×1.6
+922|Radius 1 ·
+923|Radius 1 · 5 s
+924|radius
+925|times
+926|times in a row without missing
+927|City Development
+929|Develop the City
+932|Park
+933|Park vehicles in bays. Income grows with the city. Choose rental income or use your fleet to support your build.
+935|District upgraded: level
+936|Requires district level 3 and a shift of at least 20 seconds. Special vehicles use normal traffic slots.
+937|District Fully Developed
+938|Your District Grew Stronger
+939|District level
+940|district
+941|Districts unlock through chapter earnings, not your wallet balance. Purchases do not delay unlocks. Each map has its own experience: complete orders to increase payout and difficulty.
+942|RANK
+959|City rating: lv.
+960|Recommended Now
+961|Record
+962|Record:
+973|Service Rhythm
+976|Center Rhythm
+979|money, the ordinary tree, garages and their vehicles, district access, working levels and chapter counters.
+980|s
+981|s, district access, working levels and chapter counters.
+982|s.
+986|Build
+987|Build changed. Its protocols have been restored.
+988|Fixed build. Your city's money, levels and mastery are preserved.
+989|You can change the network build after the shift.
+990|RESETS AT PRESTIGE
+991|Resets:
+992|This resets
+993|above
+995|Available
+996|Your Own Street
+998|Connected Nodes
+1003|Perform
+1004|Current Service Payout
+1005|s
+1006|Sectors
+1007|seconds
+1008|SECONDS
+1009|seconds.
+1010|seconds. Fixed build. Your city is preserved.
+1023|seconds to service each vehicle.
+1026|service
+1035|Service Crews
+1038|Service Station
+1042|Crews Network
+1049|Current Power
+1061|click power per rank
+1074|Download Saves
+1075|Discount:
+1076|speed · +
+1080|Speed Rate
+1081|speed rate: ×
+1084|Movement Speed
+1086|on the left
+1087|The next chapter requires higher earnings. There is no mandatory waiting. Durability and deep skill prices increase. Base payout grows by 14% per chapter.
+1088|Next chapter: +8% franchise and a new city build
+1089|Next Reward
+1090|Next Shift
+1091|Next Unlock: Contracts
+1092|Next Unlock: Three Builds
+1093|Next Bonus Later
+1094|Next prestige: +24 permanent nodes, convoys and the Dispatcher challenge
+1095|Next prestige: +57 ordinary nodes, +24 permanent nodes and the first service challenges
+1096|Next prestige: +57 ordinary nodes, the first 48 permanent nodes and special trips
+1097|Next prestige: Valuable Freight and City Exam
+1098|Next Step: An Upgrade
+1099|Slot
+1100|Slot cleared.
+1101|Order Service
+1102|shifts
+1103|shifts ·
+1104|shifts · chapter
+1105|Shift
+1106|Shift → Upgrade → Next Shift
+1107|SHIFT COMPLETE
+1108|Factory Shift
+1109|Shift Running
+1110|Shift Paused
+1112|Shift With Your Previous Build
+1113|Change Build
+1115|Finish the Order First
+1116|Learn Connected Nodes First
+1117|below
+1118|Let's Improve the Next Shift
+1122|neighboring targets
+1124|The save changed in another tab. Reload before recovering it.
+1125|The save changed in another tab. Reload the page.
+1126|SAVES
+1127|Saved locally · cloud sync will retry on connection
+1128|Saved locally · portal currently unavailable
+1129|Stays After Prestige.
+1130|Stays After Every Prestige.
+1131|Preserved:
+1135|on the right
+1139|Default
+1140|Service Standards
+1142|Standards, routing, crews, academy, diesel alliance, factory rules and service rhythm. Learn protocols with district licenses; limited slots let you build different combinations.
+1143|Will Be Stronger.
+1150|Play Style
+1151|Cost:
+1156|Your Garage Fleet.
+1157|Your City
+1158|Your Order
+1159|Your Next Big Step
+1160|Your First Shift
+1161|YOUR BUILD
+1162|Current payout includes map level, mastery and upgrades. Rarity, precision and group click bonuses are added separately.
+1163|Your current data stays on this device. Choose a validated backup to replace current progress; the original data will also be saved separately.
+1165|Now Try It Yourself
+1168|Precision Only
+1172|Precise Hand
+1173|Precision Combo
+1174|precise
+1177|Precise Landing
+1180|Precision Burst
+1181|Precision Burst · Double Work
+1182|Precise Forecast
+1184|Precision Service
+1185|Precision Service: hold one target; every third precise hit is stronger. Area Service: cover three targets with one circle. Automation: click to assign a target to the crew. Change builds for free between shifts.
+1187|Precise Finish
+1188|precise VIPs
+1189|Vehicles
+1192|Third Slot
+1194|Three VIPs: perform at least half the work on each at the body's center.
+1195|T
+1197|K
+1201|Heavy targets: +
+1204|Every Vehicle Has Its Own Route.
+1205|Every vehicle has its own route
+1206|Remove
+1207|Remove Vehicle
+1208|Remove This Vehicle From the Bay?
+1209|Hold and move the circle after a vehicle until its gauge is full.
+1210|Hold and move the circle after a vehicle: refueling performs two hits per second. You can also click separately. The circle is your real hit area. Covered vehicle bodies receive work; completed orders earn payout and experience. Power reduces required hits, while radius helps service groups.
+1211|hold on the target
+1212|Hold on one target: the third precise click is stronger.
+1214|already in your wallet.
+1215|Already in your wallet. Watching an ad adds the same amount again.
+1216|already included
+1217|ordinary tree nodes and the garage fleet with
+1219|Your upgrade is already active.
+1220|UPGRADES
+1221|Upgrades
+1222|Upgrade
+1223|Upgrade ·
+1224|Upgrade the Service Station
+1225|Upgrade Fleet
+1226|Smart Routing
+1227|Balanced
+1229|Simplified refueling: no can rotation.
+1230|lv.
+1231|lv. ·
+1232|ranks of the upgrade
+1233|level
+1234|Level
+1235|Level 10 in any district unlocks two slots and licenses. Learn a protocol and equip it separately: a learned but unequipped protocol has no effect. Presets are saved for each specialization. The third slot unlocks at level 20.
+1237|Traffic Acceleration
+1239|The tutorial target stays still · timer assistance is given once
+1240|Tutorial Order
+1248|finishes with your build
+1250|Franchise
+1251|FRANCHISE / CHAPTER
+1252|Your franchise grew 8% stronger. Choose a project for the next chapter.
+1254|Build Stats
+1255|Good Work
+1257|goals · +
+1258|Assistant Targets
+1259|GOALS COMPLETE
+1260|Field Goals · Kept After Prestige
+1261|shift goals
+1262|target will be serviced faster. Explore the full tree later.
+1267|chain target per rank
+1270|valuable freight orders
+1271|Center
+1274|Chain Targets
+1276|Non-stop Workshop
+1279|Partial service: +
+1281|bp.
+1282|blueprints
+1283|blueprints and restart
+1284|Saved Blueprints
+1285|blueprints?
+1286|Complete at least two orders as a group four times in a single shift
+1288|Clear Skies
+1289|Clean Route
+1290|Prerequisites
+1291|What Shall We Upgrade?
+1292|chance
+1294|Critical Chance
+1303|Six priority finishes by the crew. Maximum 16 manual inputs.
+1311|The emblem changes the service's appearance on the field. It does not affect income or power.
+1312|This copy failed validation. Choose another one.
+1313|This City
+1314|Effect at Its Cap
+1315|Build effect:
+1316|BUILD EFFECTS
+1318|I'm Maxim. Hold and move the circle after a vehicle until its gauge is full to earn money. Then we'll buy your first upgrade.

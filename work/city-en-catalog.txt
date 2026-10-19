@@ -1,0 +1,569 @@
+0|Absolute Precision
+2|Aviation Service Center
+3|Aviation Service
+4|Bus
+5|Automation
+7|automatic target
+8|Automatically performs 0.5 work every 3 seconds
+9|Automatically performs 0.8 work every 3 seconds
+11|automatic work after a hit
+12|Autonomous Network
+13|Autonomous Franchise
+14|Autonomous Metropolis
+15|Autonomous Operator
+16|Autonomous Terminal
+17|Route Adaptation
+18|Adaptive Service
+20|Network Academy
+21|Operators Alliance
+28|Contract Archive
+29|Experience Archive
+33|base fleet income
+38|Coastal Crew
+39|Gentle Service
+40|Concrete Mixer
+43|Long Shift
+46|Big Reputation
+47|Major Route
+49|Heavy Traffic
+50|Large Reserve
+56|Contract Bonus
+59|Franchise Bonus
+67|Crew Resonance
+71|Splash
+72|Fast Team
+74|Fast Opening
+75|Fast Pumps
+76|Quick Launch
+77|Fast Corridor
+78|Fast solo trip along a lane
+79|Quick Start
+89|Keen Eye
+91|Evening Route
+95|Forklift
+98|SUV
+101|Air Support
+104|Wave
+105|Franchise Wave
+106|Wave Terminal
+110|Time
+119|Second Team
+120|Second Site
+121|Second Perimeter
+122|Second Crew
+132|Choose a chapter project
+142|Departure through an intersection
+146|Plan Completed
+150|High Pressure
+152|Garages
+154|Garage Fleet
+155|Network Guarantee
+156|Geometry
+157|Flexible Schedule
+159|Deep Service
+165|City Academy
+167|City Network
+168|City Expertise
+169|City Capital
+171|City Resonance
+172|City Service
+173|City Rate
+175|City Crew
+176|Hot Start
+182|Non-stop freight delivery
+183|Truck
+184|Freight Contract
+185|Cargo Plane
+186|Freight Service
+187|Freight Locomotive
+192|Group Coverage
+193|Distant Regions
+194|chain range
+195|Long-range Connection
+196|Extended Network
+198|Movement along a taxiway
+200|Double Delivery
+201|Double Contact
+204|Service Depot
+207|Diesel Service
+208|Diesel Express
+210|Drone Dispatcher
+215|Long Chain
+216|Longer Shift
+217|Long Window
+218|Long Route
+220|Customer Trust
+221|Regional Trust
+222|Rental Agreements
+223|Franchise Share
+224|Extra Time
+225|Extra Bays
+227|Extra Crew
+230|Delivery Without Borders
+232|Concrete delivery along the service lane
+240|Income
+244|Metropolis Income
+246|Precision Income
+248|income per 8 ordinary nodes
+249|income per extra vehicle type; up to 3 types
+250|income for completing the last target on the field
+251|income for completed targets
+252|income per 8 learned nodes
+253|Drone
+258|Unified Network
+259|Unified Scheduler
+260|Unified Standard
+264|Rail Network
+266|Rail Alliance
+268|Living Traffic
+274|Completes a target with less than 2.5% work remaining
+275|Completing a direct target transfers 16% of click work to another target
+289|Factory Service
+290|order
+298|Route Completion
+306|Time Reserve
+307|Team Reserve
+308|Operator Reserve
+309|Overtime Reserve
+310|Terminal Reserve
+327|Green Wave
+338|Pulse Network
+339|City Reputation
+340|Industrial Network
+341|Industrial Alliance
+342|Tools
+343|Intensity
+346|Intermodal Network
+352|Final Bonus
+354|chain range
+355|contract cash bonus
+357|final earnings for completing a full shift
+358|critical hit multiplier
+360|click area radius
+361|click radius
+363|starting radius
+364|starting radius
+366|Every eighth hit deals +0.4 work within double radius
+367|Every twelfth hit deals +0.3 work to the whole field
+368|Every sixth hit deals 15% power to another target
+369|Every tenth successful click deals +0.6 work
+376|Capital
+377|Operator Capital
+378|Network Capital
+380|Mining Dump Truck
+383|Motorboat
+385|District Qualification
+386|Customer Base
+390|Collective Service
+391|Delivery Convoy
+393|District Team
+394|Commercial Fleet
+395|Continental Connection
+400|Contract Academy
+401|Contract School
+402|Contract Records
+404|Regional Contracts
+405|Network Contracts
+407|Focus
+410|Brief stops along a passenger route
+411|Corporate Trips
+412|Corporate Capital
+414|critical chance
+415|Round-the-clock Network
+416|Major Operator
+419|Light Service
+420|Car
+426|Logistics
+427|Logistics Union
+431|m chain range
+432|Mainline
+433|Mainline Connection
+440|Shunting route with work stops
+441|Shunting Locomotive
+443|Route with stops
+446|Group Contract
+447|Mass Service
+449|Pump Master
+450|Mastery
+462|Metropolis
+467|Slow water route around the piers
+468|Slow freight trip
+469|Slow quarry trip
+470|Interregional Experience
+474|traffic slots on the field
+475|field slots
+477|traffic slot
+478|Minibus
+481|Global Reach
+486|critical multiplier
+487|critical hit multiplier
+488|Mobile Pump
+493|Sea Terminal
+494|Motorcycle
+495|Powerful Critical
+499|Effects trigger 1 hit sooner: surges, waves, drones and crews
+500|Effect cycles require 1 fewer hit
+502|10% shorter assistant interval
+503|10% gentler durability growth; capped at 60%
+504|12% shorter assistant interval
+505|15% faster assistant interval
+506|20% faster assistant interval
+507|4% gentler district durability growth
+508|4% gentler durability growth with district level; capped at 60%
+509|6% faster arrivals
+511|6% gentler district durability growth; capped at 60%
+512|6% gentler durability growth; capped at 60%
+513|7% shorter arrival interval
+514|8% faster assistant
+515|8% cheaper garage vehicles; capped at 24%
+516|8% gentler durability growth; capped at 60%
+525|rewards per mastery rank
+534|Ground Crew
+548|Pump Pressure
+550|Automation Legacy
+551|Academy Legacy
+552|Capital Legacy
+553|Pump Legacy
+554|Shift Legacy
+555|Pumping Station
+579|Multiple Crews
+585|new target every 4 seconds
+587|New Orders
+588|New Routes
+593|Night Shift
+594|Night Route
+598|Shared Experience
+599|Network Equipment
+603|Shared Crew
+604|Shared Dispatch
+605|Shared Synchronization
+607|Shared Coverage
+608|Shared Perimeter
+609|Shared Rhythm
+610|Shared Standard
+611|United Crew
+612|United Services
+613|Work Volume
+618|One-way traffic along lanes
+619|Patience
+621|Payout
+623|Pays 4% of work completed on remaining orders
+624|Pays 6% of work completed on unfinished orders at the end of a full shift; capped at 30%
+626|payout at the end of a shift
+627|payout in the last 3 seconds
+628|payout for work completed on remaining orders; capped at 30%
+629|payout for trucks, trains and industrial vehicles.
+630|payout per completed target; up to 20 targets
+631|payout per 10 hits; up to 10 steps
+632|payout per 8 learned nodes
+634|payout per mastery rank
+635|payout per mastery rank
+636|payout per district level
+637|payout per district level beyond the first; up to 20 levels
+638|payout per district level beyond the first; capped at 20 levels
+639|completion payout
+640|payout for assistant completions
+641|order payout
+642|payout for cars and buses.
+643|payout for group completions
+644|special trip payout
+645|payout for the first 5 orders
+646|payout for the first 5 orders of a shift
+647|payout for completing multiple targets with one click
+648|payout for group completions
+649|payout for direct completion with a precise click
+651|Connection Experience
+652|Crew Experience
+654|experience for a shift contract
+655|district experience
+656|district experience per completed order
+658|district experience
+659|Experienced Hand
+661|Service Founder
+663|Special Trips
+666|Special Rate
+670|Resonant Echo
+680|Unlocks SUVs, trucks and industrial vehicles for the fleet
+681|Unlocks the fleet and 2 parking bays
+686|Shift Opening
+701|Coverage
+703|Parallel Service
+704|Equipment Fleet
+706|parking bays
+707|parking bays, up to 12
+708|Passenger Ferry
+709|Passenger route with stops
+710|Passenger Hub
+711|Passenger Center
+712|Passenger Express
+718|First Delivery
+726|First Perimeter
+729|Transfer
+730|Reprocessing
+733|Pickup
+735|Smooth curve on the water
+736|Smooth movement along a city lane
+738|Shift Plan
+739|Scheduler
+744|Repeat Delivery
+745|repeat hit
+751|Click Support
+755|Late Crew
+766|Police Patrol
+770|Assistant
+788|Port Service
+797|Last Order
+798|Last Push
+799|Last Mile
+800|Last Delivery
+803|Vehicle Supplier
+809|Traffic
+811|Flow Power
+813|Master's Touch
+815|Practice
+819|bonus for a full shift
+820|Premium Routes
+822|Shift Bonus
+823|Operator Bonus
+830|Suburban Network
+834|Priority Orders
+852|Industrial Pump
+853|Industrial Service
+862|Direct Delivery
+863|Straight freight route
+874|work to the nearest target outside the circle
+876|wave work
+877|wave work on every eighth hit
+878|work to the whole field every twelfth hit
+879|periodic work to the whole field
+880|work for all services and +8% district experience.
+881|drone work on every sixth hit
+882|work per click
+883|work per vehicle mastery rank
+884|work per mastery rank
+885|work per vehicle mastery rank
+886|work and income in all districts
+887|work and payout
+888|work and payout in all districts
+889|work on every tenth hit
+891|periodic surge work
+892|work on buses
+893|work on buses, trucks, vessels and planes
+894|work on city traffic
+895|work on freight vehicles
+896|work on rail vehicles
+898|work on motorboats
+899|work on cars and taxis
+900|work on cars, taxis and motorcycles
+901|work on passenger buses
+902|work on industrial vehicles
+904|work on planes
+905|work on vessels
+906|work on vehicles with base durability up to 23
+907|work on heavy vehicles
+908|work on vans and trucks
+909|work on targets below half durability
+910|assistant work
+911|assistant work without clicks. Automation: +15% payout for priority targets and priority transfer
+912|assistant work without recent hits
+913|assistant work with no hits for 2 seconds
+914|assistant work after a recent hit
+915|assistant work after a hit
+916|work on a neighboring target outside the circle
+918|Work route with stops
+919|Working Rhythm
+920|Radius
+928|Developed Routes
+930|Combo Acceleration
+931|Hub Unloading
+934|Surge
+943|Early Departure
+944|Early Crew
+945|Crew Schedule
+946|Distributed Service
+947|Automation Accounting
+948|Billing Center
+949|Regional Network
+950|Regional Rate
+951|Regular Trips
+952|Time Reserve
+953|Dispatcher Reserve
+954|Franchise Reserve
+955|Resonance
+956|Click Resonance
+957|District Resonance
+958|Trip Rate
+963|Contract Reputation
+964|Master's Reputation
+965|Metropolis Reputation
+966|District Reputation
+967|Network Reputation
+968|Relay
+969|Rhythm
+970|City Rhythm
+971|Pulse Rhythm
+972|Master's Rhythm
+974|Terminal Rhythm
+975|Franchise Rhythm
+977|Robotic Station
+978|Reputation Growth
+983|Plane
+984|Independent Shift
+985|Independent Crew
+994|Free Lane
+997|Connected Stations
+999|District Connection
+1000|Service Connection
+1001|Terminal Connection
+1002|Crew Connection
+1011|second added to a shift
+1012|second added to the overtime cap
+1013|second added to the starting shift
+1014|seconds per 10 hits
+1015|seconds per completion
+1016|seconds per completion; up to +8 seconds
+1017|seconds per completed target
+1018|seconds per completed order
+1019|seconds per 10 hits
+1020|seconds added to the extra-time cap
+1021|seconds added to a shift
+1022|seconds added to the overtime cap
+1024|seconds added to the overtime cap
+1025|seconds of vehicle presence
+1027|Service to the End
+1028|Service Crew
+1029|Service Guarantee
+1030|Service Zone
+1031|Service Orbit
+1032|Service Network
+1033|Service Franchise
+1034|Service Relay
+1036|Service Drone
+1037|Service Cascade
+1039|Service Rhythm
+1040|Order Combo
+1041|Auto Service Network
+1043|Contract Network
+1044|Delivery Network
+1045|Coverage Network
+1046|Regional Network
+1047|Power
+1048|Click Power
+1050|Power Drive
+1051|power at the end of a shift
+1052|power at the start of a shift
+1053|power in the first 3 seconds
+1054|power in the first 3 seconds of a shift
+1055|power in the last 3 seconds
+1056|drone power
+1057|power per completed order; up to 10 orders
+1058|power per combo step
+1059|power per combo step of 5 hits
+1060|click power
+1062|click power when hitting multiple targets
+1063|group hit power
+1064|group power. Area build: +10% payout for two targets completed with one direct click
+1065|repeat click power on the same target
+1066|power on a group hit
+1067|power against targets with full work remaining
+1068|precise hit power
+1069|precise click power. Precision build: +20% payout for a finish with the third precise click
+1070|chain power
+1071|chain hit power
+1072|Strong Franchise
+1073|Drone System
+1077|traffic speed and +6% order payout
+1078|traffic speed and +9% order payout
+1079|Fast Lane
+1082|Fast Terminal
+1083|Fast Routes
+1085|Coordinated Team
+1111|Planned Shift
+1114|Mixed Fleet
+1119|Shared Work
+1120|Coordinated Service
+1121|Neighboring Regions
+1123|a neighboring target receives 40% work
+1132|Crews Union
+1133|Specialization
+1134|Specialist
+1136|Immediately adds a new target after every third completion
+1137|Stable Routes
+1138|Service Standard
+1141|Network Standards
+1144|starting chain target
+1145|starting income
+1146|starting automatic work
+1147|starting payout
+1148|starting power
+1149|starting targets
+1152|Taxi
+1153|District Rate
+1154|Rate Network
+1155|Rate Expertise
+1164|Tempo
+1166|Master's Technique
+1167|Technology
+1169|Precise Automation
+1170|Precise Crew
+1171|Precise Dosing
+1175|Precise Schedule
+1176|Precision
+1178|Precise Contract
+1179|Precise Refueling
+1183|Precise Accounting
+1186|Precise Start
+1190|vehicles at the start of a shift
+1191|Third Perimeter
+1193|Third Team
+1196|Turbo Pump
+1198|Heavy Logistics
+1199|Heavy Vehicles
+1200|Heavy taxiing along the air corridor
+1202|Heavy Operator
+1203|Heavy Drive
+1213|Convenient Window
+1218|Hub Economy
+1228|Tenant Management
+1236|Enhanced Wave
+1238|Steady Rhythm
+1241|Crews Federation
+1242|Drones Federation
+1243|Final Delivery
+1244|Final Acceleration
+1245|Final Pulse
+1246|Final Service
+1247|Final Standard
+1249|Finisher
+1253|Van
+1256|Good Rate
+1263|target in the periodic wave
+1264|target for the assistant
+1265|assistant target
+1266|chain target
+1268|chain target; capped at 12
+1269|Valuable Freight
+1272|Pressure Center
+1273|Central Crew
+1275|Chain
+1277|Rush Hour
+1278|Partial Service
+1280|Frequent Trips
+1287|Clean Delivery
+1293|chance of double assistant work
+1295|critical hit chance
+1296|special trip chance
+1297|chance to repeat click work
+1298|chance of a target with double work and triple payout
+1299|echo chance
+1300|chance of double assistant work
+1301|critical hit chance
+1302|echo chance
+1304|Wide Network
+1305|Wide View
+1306|Wide Service
+1307|Dispatchers School
+1308|Route School
+1309|Crew School
+1310|Express Routes
+1317|Echo

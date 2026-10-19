@@ -1,0 +1,4 @@
+import {simulate} from './simulate-three-builds';import {COST_BALANCE} from '../src/city-balance';import {createCity,prestige,PERKS,canBuySkill,skillCost,purchaseSkill} from '../src/city-core';
+const base=createCity();function perks(s:typeof base){prestige(s);for(let i=0;i<3;i++){const n=PERKS.filter(n=>canBuySkill(s,n.id,true)).sort((a,b)=>skillCost(s,a.id,true).cmp(skillCost(s,b.id,true)))[0];if(n)purchaseSkill(s,n.id,'max',true);}}
+for(let chapter=0;chapter<5;chapter++){const r=simulate('automation',2,false,base,180*60000,false,{advice:true,ads:'none'});console.log('baseline',chapter+1,r.wallMinutes);if(chapter<4)perks(base);}
+for(const factor of [9.5,10.5]){COST_BALANCE.chapterPrices[5]=factor;const s=structuredClone(base);perks(s);const r=simulate('automation',2,false,s,180*60000,false,{advice:true,ads:'none'});console.log('factor',factor,'minutes',r.wallMinutes);}

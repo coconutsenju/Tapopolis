@@ -1,0 +1,33 @@
+{
+  "name": "dream-city",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5180 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "test": "tsx --test tests/*.test.ts",
+    "simulate": "tsx work/simulate-three-builds.ts",
+    "verify:builds": "tsx work/verify-three-builds.ts",
+    "verify:city": "tsx work/verify-city.ts",
+    "verify:progression": "tsx work/verify-progression.ts",
+    "verify:regions": "tsx work/verify-regional-ui.ts",
+    "audit:regions": "tsx work/audit-regional-economy.ts",
+    "simulate:prestige": "tsx work/simulate-three-builds.ts --long --slow",
+    "smoke:city": "tsx work/smoke-city.ts",
+    "verify:interaction": "tsx work/verify-interaction.ts",
+    "verify:fuel": "tsx work/verify-fuel.ts",
+    "verify:traffic": "tsx work/verify-traffic.ts",
+    "audit:balance": "tsx work/audit-balanced-city.ts 10",
+    "audit:ads": "tsx work/audit-ad-economy.ts"
+  },
+  "dependencies": {
+    "decimal.js": "^10.6.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0",
+    "typescript": "^5.9.0",
+    "tsx": "^4.20.0",
+    "@types/node": "^24.0.0"
+  }
+}

@@ -1,0 +1,260 @@
+442|route unlocked
+444|Area Service
+445|group bonus ×1.6
+448|City Master
+451|Vehicle mastery,
+452|vehicle mastery, total earnings, blueprints, the permanent tree, builds, unlocked services and their emblems.
+453|convoy vehicles
+454|Vehicle for Bay
+455|Vehicle replaced. Fleet income updated.
+456|The vehicle leaves the fleet without a refund. The bay becomes available.
+457|Vehicle parked. Passive income is already running.
+458|Vehicle removed. The bay is available.
+459|vehicles and income
+460|Vehicles Earn Passive Income
+461|Vehicles work while you develop the city
+463|City Service Medals
+464|medals for different service styles. Meet their goals in one full shift. Medals stay after prestige.
+465|Service Medals
+466|Medal Earned
+471|Menu
+472|Traffic Slots
+473|Field Slots
+476|Slots:
+479|min at the current income rate
+480|minutes.
+482|M
+483|B
+484|Rental multiplier: ×
+485|Critical Multiplier
+489|Available to Learn
+490|You can continue without signing in. Your city is saved on this device.
+491|My City
+492|Marine Service
+496|Music
+497|Music is currently unavailable. Other sounds still work.
+498|Music: Chills — Holizna · CC0
+501|Effect cycles require 1 fewer hit per rank
+510|6% gentler district durability growth per rank
+517|Patrol on Duty
+518|At level
+519|Protocols unlock at level 10, offering another way to strengthen your build.
+520|Commercial Fleet skill
+521|skills and unlocks. Your purchased power is kept; the one-time timer assistance will not repeat.
+522|PRESTIGE REWARD
+523|Reward:
+524|Rewards are emblems and new contracts. These runs do not grant city money or levels. Attempts are free.
+526|Reliable Delivery
+527|Reliable Dock
+528|Reliable Service
+529|inputs
+530|Click near the marked target. The entire circle works, not just its center.
+531|Press
+532|Press Upgrade on Click Power. The first rank costs 9 ₽ and increases work per hit from 1 to 1.5. It takes effect next shift.
+533|Click a vehicle to assign priority. Release the button: holding also counts as inputs.
+535|Assign targets with clicks. Crews help automatically.
+536|Fleet role changed.
+537|assign a target with a click
+538|penalties
+539|Penalties:
+540|Earn another
+541|saved blueprints and the permanent tree stay. The logistics network, licenses, medals, challenges and service emblems also stay.
+542|Cover the marked target with your circle
+543|Cover the marked vehicle with your circle
+544|Cover a vehicle with your circle
+545|Cover three vehicles with your circle: groups refuel faster.
+546|Cover vehicles with your circle and complete orders.
+547|Cover three targets: groups receive more work.
+549|BRANCHES /
+556|configure your build
+557|Branch Root
+558|Starting Mode
+559|Start
+560|Start Challenge
+561|Start a New Chapter
+562|Start Tutorial
+563|Start Shift
+564|Keep your circle away from the patrol, even while holding. A mistake sets your radius to 1 for five seconds and temporarily disables chains and waves. Crews are safe. You lose no money.
+565|Keep your circle away from the patrol. Penalty: radius 1 for 5 seconds.
+566|Could not export data:
+567|Could not load audio. Reload the page.
+568|Could not load images.
+569|Could not write the copy. Original data remains backed up.
+570|Could not write a backup. Your selection has not been applied.
+571|Could not open the save.
+572|Could not read progress. Original data has been preserved.
+573|Could not save this action.
+574|Could not preserve original data. Recovery has stopped.
+575|Could not save updated progress.
+576|Could not save the ad display
+577|Could not save the ad request
+578|Invalid challenge profile
+580|NEW FEATURE
+581|New Chapter
+582|A New City Chapter
+583|A new chapter has begun.
+584|New vehicle:
+586|New goal at level
+589|New Medals
+590|New vehicles from the next shift:
+591|New level after this shift
+592|New nodes:
+595|Reach the chapter earnings goal, unlock the Airport and develop a map to the required level in this chapter. See the exact reward and losses before resetting. Mastery, services, protocols and permanent skills stay. The first resets unlock new tree sectors.
+596|Requires Connected Nodes
+597|The cloud copy is damaged. Your local city is preserved.
+600|Serviced
+601|Service vehicles to develop the district
+602|Tutorial
+606|Public Service
+614|A normal shift starts at 10 seconds. Skills extend it. On the results screen, buy one or multiple ranks; every purchase requires your input. The improvement and total cost are shown before purchase.
+615|Standard mode. Click any vehicle.
+616|Cover several vehicles more easily with one click.
+617|One touch is not enough: fill the gauge. Press Another Shift and hold on one target. Tutorial hits do not create a separate currency or extra reward.
+620|Pays for itself in about
+622|Payout ×3. Perform half the work at the body's center for another +25%.
+625|payout
+633|payout per rank
+650|Bulk Agreements
+653|experience
+657|district experience per rank
+660|Experienced Shift
+662|Your main city is preserved. The first completion reward is awarded once.
+664|Special Trips — After First Prestige
+665|Special Customer
+667|remaining
+668|Separate Runs · Permanent Rewards
+669|SEPARATE RUNS · PERMANENT UNLOCKS
+671|Unlocks at level
+672|Unlocks at Level 5
+673|Unlocks Later
+674|Unlock the Airport map
+675|Unlock a New District
+676|Unlock parking in the Garages branch
+677|Unlock chains, echoes, drones and automatic crews in the tree.
+678|Unlock at Level 10
+679|Opening video…
+682|New District Unlocked
+683|Unlocked
+684|Airport Unlocked
+685|Emblem unlocked:
+687|unlocked permanently
+688|Unlocked 57 ordinary nodes, the first 48 permanent nodes and special trips.
+689|Unlocked another 57 ordinary nodes, 24 permanent nodes and the first service challenges.
+690|Unlocked the Valuable Freight challenge and City Exam.
+691|Unlocked the last 24 permanent nodes, convoys and Dispatcher challenge.
+692|Unlocked Vehicles and Payouts
+693|Open
+694|Open the Garages Branch
+695|Open Tree
+696|Unlock Commercial Fleet
+697|Unlock Fleet: 2 Bays
+698|Open Protocols
+699|Cancel Selection
+700|Service Appearance
+702|Save error. Reload the page.
+705|Parking Bays
+713|PASSENGERS
+714|Patrol
+715|Patrol · do not click
+716|Patrol: radius 1 for 5 seconds
+717|Paused
+719|Your first reward starts at 6 blueprints.
+720|First shift in this district during this chapter
+721|Your First Upgrade: Click Power
+722|Unlock Your First Two Bays in the Tree.
+723|FIRST STEPS ·
+724|First steps complete. Contracts unlock at level 3.
+725|First Class
+727|the first available bay
+728|Before a shift, a goal appears next to district experience. Complete it and wait until the timer ends to earn +20% payout and 3 experience. Ending early forfeits the contract bonus. Skipping has no penalty.
+731|Reassign the permanent tree for free. Refund:
+732|Drag the Field
+734|Smooth refueling animation enabled.
+737|District Plan
+740|On Schedule
+741|Retry
+742|Retry Loading
+743|Retry Cloud Connection
+746|You can replay the tutorial between shifts.
+747|Replaying the tutorial keeps your
+748|Upgrade
+749|Preparing your city…
+750|Preparing images…
+752|Connection is currently unavailable. Progress is saved on this device.
+753|Shift Details
+754|Hints disabled. You can replay the tutorial from the menu.
+756|Later
+757|Still Locked
+758|No purchase is available yet. Start another shift and save for an upgrade.
+759|Show
+760|Show All Vehicles
+761|Show Only Unlocked Vehicles
+762|Show Target
+763|left the district
+764|Purchases are available after the shift.
+765|Purchases After the Shift
+767|Full Rent
+768|Full Tree
+769|Get
+771|Assistant:
+772|Got It
+773|Got It · Start
+774|Hits Until Crew
+775|Hits Until Wave
+776|Hits Until Drone
+777|Hits Until Surge
+778|consecutive hits
+779|Hit
+780|Hit the vehicle body. Chains and group effects will return soon.
+781|Hit vehicles
+782|Expand Your Fleet
+783|Try
+784|Let's Try Again
+785|Let's Complete One Order
+786|Attempt Complete
+787|Port Team
+789|AFTER
+790|On return, earn 50% income for your time away, up to 8 hours. Prestige resets the entire fleet.
+791|After Second Prestige
+792|After the Shift
+793|The normal 10-second shift starts after this order.
+794|After First Prestige
+795|Choose an upgrade after the shift
+796|After Third Prestige
+801|Last Shift
+802|View Conditions
+804|PERMANENT LOGISTICS NETWORK
+805|PERMANENT PROGRESSION / CHAPTER
+806|Permanent upgrade learned.
+807|Built · stage
+808|Build Your Own Combination of Effects.
+810|Field traffic density stays the same.
+812|spent blueprints.
+814|CITY RULES
+816|Effect Cap Reached
+817|The previous vehicle will leave the fleet without a refund.
+818|Premium Service
+821|bonus +
+824|Prestige
+825|Prestige: An Optional New Chapter
+826|Prestige is a late-game step. Develop your city to earn blueprints for the permanent tree.
+827|PRESTIGE / NEW CHAPTER
+828|PRESTIGE READY
+829|Prestige and Permanent Upgrades
+831|SEASIDE / CHAPTER
+832|Crew Priority
+833|Crew Priority ·
+835|Priority Order
+836|priority contract
+837|Priority Service
+838|Try Your Upgrade Next Shift
+839|Progress changed in another tab. Reload this page.
+840|PROGRESS ON TWO DEVICES
+841|Local progress · cloud currently unavailable
+842|Progress saved on this device
+843|Progress saved locally and in the cloud
+844|Keep servicing the marked target.
+845|Continue
+846|Chapter Project · Free Changes Between Shifts
+847|Chapter project selected.
+848|COMPLETED

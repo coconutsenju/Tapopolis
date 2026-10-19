@@ -1,0 +1,9340 @@
+[
+  {
+    "i": 0,
+    "ru": "Абсолютная точность",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1,
+    "ru": "Авиасервис",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 2,
+    "ru": "Авиатехнический центр",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 3,
+    "ru": "Авиационный сервис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 4,
+    "ru": "Автобус",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 5,
+    "ru": "Автоматизация",
+    "files": [
+      "city-catalog.ts",
+      "city-challenges-ui.ts",
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 6,
+    "ru": "Автоматическая работа",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 7,
+    "ru": "автоматическая цель",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 8,
+    "ru": "Автоматически выполняет 0,5 работы каждые 3 секунды",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 9,
+    "ru": "Автоматически выполняет 0,8 работы каждые 3 секунды",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 10,
+    "ru": "автоматической работы за ранг",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 11,
+    "ru": "автоматической работы после клика",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 12,
+    "ru": "Автономная сеть",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 13,
+    "ru": "Автономная франшиза",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 14,
+    "ru": "Автономный мегаполис",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 15,
+    "ru": "Автономный оператор",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 16,
+    "ru": "Автономный терминал",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 17,
+    "ru": "Адаптация маршрута",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 18,
+    "ru": "Адаптивный сервис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 19,
+    "ru": "Академия логистики",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 20,
+    "ru": "Академия сети",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 21,
+    "ru": "Альянс операторов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 22,
+    "ru": "Анимация заправки",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 23,
+    "ru": "Аренда",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 24,
+    "ru": "АРЕНДА / ПАССИВНЫЙ ДОХОД",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 25,
+    "ru": "аренда ×",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 26,
+    "ru": "Аренда работает и во время меню.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 27,
+    "ru": "аренды",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 28,
+    "ru": "Архив договоров",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 29,
+    "ru": "Архив опыта",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 30,
+    "ru": "Аэропорт",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 31,
+    "ru": "Базовая выплата",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 32,
+    "ru": "Базовая работа",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 33,
+    "ru": "базового дохода парка",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 34,
+    "ru": "базовой оплаты",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 35,
+    "ru": "Бак полон",
+    "files": [
+      "city-fuel.ts"
+    ]
+  },
+  {
+    "i": 36,
+    "ru": "Без перерыва",
+    "files": [
+      "city-logistics.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 37,
+    "ru": "Без протокола",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 38,
+    "ru": "Береговой экипаж",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 39,
+    "ru": "Бережный сервис",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 40,
+    "ru": "Бетономешалка",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 41,
+    "ru": "Ближайшее усиление",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 42,
+    "ru": "БОКС",
+    "files": [
+      "city-garage-ui.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 43,
+    "ru": "Большая смена",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 44,
+    "ru": "Больше заработок — больше награда.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 45,
+    "ru": "Больше сочетаний постоянных эффектов",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 46,
+    "ru": "Большое имя",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 47,
+    "ru": "Большой маршрут",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 48,
+    "ru": "Большой охват",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 49,
+    "ru": "Большой поток",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 50,
+    "ru": "Большой резерв",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 51,
+    "ru": "Бонус аренды зачислен.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 52,
+    "ru": "Бонус в слоте",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 53,
+    "ru": "Бонус видео зачислен.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 54,
+    "ru": "Бонус видео: +",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 55,
+    "ru": "Бонус завершения — в массовой сборке.",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 56,
+    "ru": "Бонус контракта",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 57,
+    "ru": "Бонус приоритета — в автоматической сборке.",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 58,
+    "ru": "Бонус финиша — в точной сборке.",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 59,
+    "ru": "Бонус франшизы",
+    "files": [
+      "city-expansion-catalog.ts",
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 60,
+    "ru": "бонусы сборки",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 61,
+    "ru": "Бонусы сборки",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 62,
+    "ru": "Браузер не разрешает читать хранилище. Разреши сохранение данных для игры и повтори загрузку.",
+    "files": [
+      "city-recovery-ui.ts"
+    ]
+  },
+  {
+    "i": 63,
+    "ru": "Бригада",
+    "files": [
+      "city-core.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 64,
+    "ru": "Бригада · готово",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 65,
+    "ru": "Бригада ×1,75 · интервал ×0,8 · клик ×0,8 · приоритет цели на 6 секунд",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 66,
+    "ru": "Бригада должна завершить 6 назначенных тобой целей за одну смену",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 67,
+    "ru": "Бригадный резонанс",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 68,
+    "ru": "бригадой ·",
+    "files": [
+      "city-challenges.ts"
+    ]
+  },
+  {
+    "i": 69,
+    "ru": "Бригады +30% ·",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 70,
+    "ru": "Бригады: +",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 71,
+    "ru": "Брызги",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 72,
+    "ru": "Быстрая команда",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 73,
+    "ru": "Быстрее заправляешь машины.",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 74,
+    "ru": "Быстрое открытие",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 75,
+    "ru": "Быстрые насосы",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 76,
+    "ru": "Быстрый запуск",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 77,
+    "ru": "Быстрый коридор",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 78,
+    "ru": "Быстрый одиночный рейс по полосе",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 79,
+    "ru": "Быстрый старт",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 80,
+    "ru": "В город",
+    "files": [
+      "city-main.ts",
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 81,
+    "ru": "В дерево развития",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 82,
+    "ru": "В кошельке",
+    "files": [
+      "city-main.ts",
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 83,
+    "ru": "В круге",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 84,
+    "ru": "В СБОРКЕ",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 85,
+    "ru": "в следующей смене.",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 86,
+    "ru": "В учебной части таймер стоит. Нажми рядом с отмеченным транспортом: круг должен коснуться его корпуса.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 87,
+    "ru": "в этой главе",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 88,
+    "ru": "Вернуться к покупке",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 89,
+    "ru": "Верный глаз",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 90,
+    "ru": "Весь круг курсора выполняет работу.",
+    "files": [
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 91,
+    "ru": "Вечерний маршрут",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 92,
+    "ru": "Видео · ещё",
+    "files": [
+      "city-main.ts",
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 93,
+    "ru": "Видео закрыто без награды.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 94,
+    "ru": "Видео сейчас недоступно. Можно продолжать игру.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 95,
+    "ru": "Вилочный погрузчик",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 96,
+    "ru": "включён.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 97,
+    "ru": "Включить звук",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 98,
+    "ru": "Внедорожник",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 99,
+    "ru": "ВОДА",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 100,
+    "ru": "ВОЗДУХ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 101,
+    "ru": "Воздушная поддержка",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 102,
+    "ru": "Возможности открываются уровнем любого района и сохраняются после престижа.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 103,
+    "ru": "Войти и сохранить город",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 104,
+    "ru": "Волна",
+    "files": [
+      "city-catalog.ts",
+      "city-core.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 105,
+    "ru": "Волна франшизы",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 106,
+    "ru": "Волновой терминал",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 107,
+    "ru": "Восстановим твой город.",
+    "files": [
+      "city-recovery-ui.ts"
+    ]
+  },
+  {
+    "i": 108,
+    "ru": "Восстановить: глава",
+    "files": [
+      "city-recovery-ui.ts"
+    ]
+  },
+  {
+    "i": 109,
+    "ru": "Восток",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 110,
+    "ru": "Время",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 111,
+    "ru": "Время смены",
+    "files": [
+      "city-main.ts",
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 112,
+    "ru": "Время смены:",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 113,
+    "ru": "Все боксы заняты. Нажми «Заменить» у нужной машины.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 114,
+    "ru": "Все направления",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 115,
+    "ru": "Все узлы сектора открыты",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 116,
+    "ru": "Все улучшения",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 117,
+    "ru": "Все улучшения и дерево",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 118,
+    "ru": "Вся прокачка доступна за игровой заработок.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 119,
+    "ru": "Вторая команда",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 120,
+    "ru": "Вторая площадка",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 121,
+    "ru": "Второй контур",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 122,
+    "ru": "Второй экипаж",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 123,
+    "ru": "Вход в Яндекс позволяет продолжать свой город на других устройствах.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 124,
+    "ru": "Выбери машину кликом — помощники займутся ей.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 125,
+    "ru": "Выбери машину ниже",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 126,
+    "ru": "Выбери машину: она займёт",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 127,
+    "ru": "Выбери один режим",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 128,
+    "ru": "Выбери одно усиление. Оно работает со следующей смены.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 129,
+    "ru": "Выбери одну лёгкую цель и доведи шкалу до конца. Сила клика и профильный сервис помогут; можно вернуться в предыдущий район.",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 130,
+    "ru": "Выбери одну машину и продолжай попадать по ней до полной шкалы. Деньги и опыт приносит завершённый заказ.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 131,
+    "ru": "Выбери пользу для своей сборки. Бесплатное переключение между сменами.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 132,
+    "ru": "Выбери проект главы",
+    "files": [
+      "city-projects.ts"
+    ]
+  },
+  {
+    "i": 133,
+    "ru": "Выбери свой способ игры",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 134,
+    "ru": "Выбери сектор. Новые части дерева открываются после престижа.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 135,
+    "ru": "Выбери специализацию между сменами",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 136,
+    "ru": "выбор стиля игры",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 137,
+    "ru": "Выбранная специализация начнёт действовать в следующей смене.",
+    "files": [
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 138,
+    "ru": "выбранный бокс",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 139,
+    "ru": "Выбрать машину",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 140,
+    "ru": "Выбрать район",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 141,
+    "ru": "Выбрать специализацию",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 142,
+    "ru": "Выезд через перекрёсток",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 143,
+    "ru": "Вызови 6 точных импульсов за одну смену",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 144,
+    "ru": "Выйти",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 145,
+    "ru": "Выключить звук",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 146,
+    "ru": "Выполненный план",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 147,
+    "ru": "Выполни",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 148,
+    "ru": "Выполни до конца смены: +20% денег",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 149,
+    "ru": "Выполни цель и получи +20% оплаты и 3 опыта",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 150,
+    "ru": "Высокое давление",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 151,
+    "ru": "Выше оплата и прочность.",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 152,
+    "ru": "Гаражи",
+    "files": [
+      "city-catalog.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 153,
+    "ru": "Гаражи заработали",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 154,
+    "ru": "Гаражный парк",
+    "files": [
+      "city-catalog.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 155,
+    "ru": "Гарантия сети",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 156,
+    "ru": "Геометрия",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 157,
+    "ru": "Гибкое расписание",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 158,
+    "ru": "Глава",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 159,
+    "ru": "Глубокий сервис",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 160,
+    "ru": "ГО ПРЕСТИЖА",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 161,
+    "ru": "Город выбран. Резервные копии сохранены.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 162,
+    "ru": "Город готов к новой главе",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 163,
+    "ru": "Город ждёт тебя.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 164,
+    "ru": "Город из облака",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 165,
+    "ru": "Городская академия",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 166,
+    "ru": "ГОРОДСКАЯ ИНКРЕМЕНТАЛКА",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 167,
+    "ru": "Городская сеть",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 168,
+    "ru": "Городская экспертиза",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 169,
+    "ru": "Городской капитал",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 170,
+    "ru": "Городской порт",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 171,
+    "ru": "Городской резонанс",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 172,
+    "ru": "Городской сервис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 173,
+    "ru": "Городской тариф",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 174,
+    "ru": "Городской экзамен",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 175,
+    "ru": "Городской экипаж",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 176,
+    "ru": "Горячий старт",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 177,
+    "ru": "Готов · +",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 178,
+    "ru": "Готов к смене",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 179,
+    "ru": "Готово",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 180,
+    "ru": "Готово:",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 181,
+    "ru": "Громкость воды",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 182,
+    "ru": "Грузовая доставка без остановок",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 183,
+    "ru": "Грузовик",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 184,
+    "ru": "Грузовой контракт",
+    "files": [
+      "city-projects.ts"
+    ]
+  },
+  {
+    "i": 185,
+    "ru": "Грузовой самолёт",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 186,
+    "ru": "Грузовой сервис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 187,
+    "ru": "Грузовой тепловоз",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 188,
+    "ru": "Грузовой терминал",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 189,
+    "ru": "ГРУЗЫ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 190,
+    "ru": "Группа ·",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 191,
+    "ru": "Групповое завершение",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 192,
+    "ru": "Групповой охват",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 193,
+    "ru": "Дальние регионы",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 194,
+    "ru": "дальности цепи",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 195,
+    "ru": "Дальняя связь",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 196,
+    "ru": "Дальняя сеть",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 197,
+    "ru": "Два слота и 2 лицензии для первой сборки",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 198,
+    "ru": "Движение по рулёжной дорожке",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 199,
+    "ru": "Движение: ×",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 200,
+    "ru": "Двойная подача",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 201,
+    "ru": "Двойной контакт",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 202,
+    "ru": "Действие не прошло проверку сохранения.",
+    "files": [
+      "city-storage.ts"
+    ]
+  },
+  {
+    "i": 203,
+    "ru": "Деловой центр",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 204,
+    "ru": "Депо обслуживания",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 205,
+    "ru": "Дерево франшизы",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 206,
+    "ru": "Дизельный альянс",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 207,
+    "ru": "Дизельный сервис",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 208,
+    "ru": "Дизельный экспресс",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 209,
+    "ru": "Диспетчер",
+    "files": [
+      "city-mentor-model.ts"
+    ]
+  },
+  {
+    "i": 210,
+    "ru": "Диспетчер дронов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 211,
+    "ru": "Диспетчерская",
+    "files": [
+      "city-network-ui.ts",
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 212,
+    "ru": "Диспетчерская района",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 213,
+    "ru": "Диспетчерский центр",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 214,
+    "ru": "Длина",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 215,
+    "ru": "Длинная цепочка",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 216,
+    "ru": "Длиннее смена",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 217,
+    "ru": "Длинное окно",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 218,
+    "ru": "Длинный маршрут",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 219,
+    "ru": "Добровольный бонус ×2. Опыт и заказы не меняются. Общий интервал бонусов —",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 220,
+    "ru": "Доверие клиентов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 221,
+    "ru": "Доверие регионов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 222,
+    "ru": "Договоры аренды",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 223,
+    "ru": "Доля франшизы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 224,
+    "ru": "Дополнительное время",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 225,
+    "ru": "Дополнительные боксы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 226,
+    "ru": "Дополнительные возможности. Настраивай между сменами.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 227,
+    "ru": "Дополнительный экипаж",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 228,
+    "ru": "ДОРОГИ / ВОДА / ВОЗДУХ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 229,
+    "ru": "Доставка",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 230,
+    "ru": "Доставка без границ",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 231,
+    "ru": "Доставка без потерь",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 232,
+    "ru": "Доставка бетона по сервисной полосе",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 233,
+    "ru": "Достигни уровня 3 любого района.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 234,
+    "ru": "Достигни уровня 5 любого района.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 235,
+    "ru": "Доступно",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 236,
+    "ru": "ДОСТУПНО",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 237,
+    "ru": "Доступно с уровня",
+    "files": [
+      "city-passport-ui.ts"
+    ]
+  },
+  {
+    "i": 238,
+    "ru": "Доступные улучшения изучены. Посмотри полное дерево или перейди в следующий район.",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 239,
+    "ru": "Доступных проверенных копий пока нет. Скачай исходные данные, чтобы сохранить их для восстановления.",
+    "files": [
+      "city-recovery-ui.ts"
+    ]
+  },
+  {
+    "i": 240,
+    "ru": "Доход",
+    "files": [
+      "city-catalog.ts",
+      "city-garage-ui.ts",
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 241,
+    "ru": "Доход всего парка:",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 242,
+    "ru": "Доход за разнообразие: +",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 243,
+    "ru": "Доход каждую секунду",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 244,
+    "ru": "Доход мегаполиса",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 245,
+    "ru": "Доход не даёт опыта района. Рейтинг аренды определяется лучшим рабочим уровнем города и сбрасывается при престиже. Удаление машины не возвращает её стоимость.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 246,
+    "ru": "Доход от точности",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 247,
+    "ru": "Доход парка:",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 248,
+    "ru": "дохода за 8 обычных узлов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 249,
+    "ru": "дохода за дополнительный вид машины; максимум 3 вида бонуса",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 250,
+    "ru": "дохода за завершение последней цели на поле",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 251,
+    "ru": "дохода за завершённые цели",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 252,
+    "ru": "дохода за каждые 8 изученных узлов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 253,
+    "ru": "Дрон",
+    "files": [
+      "city-catalog.ts",
+      "city-core.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 254,
+    "ru": "Другие районы",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 255,
+    "ru": "Другие улучшения",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 256,
+    "ru": "Другой способ усилиться",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 257,
+    "ru": "е попадание",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 258,
+    "ru": "Единая сеть",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 259,
+    "ru": "Единый планировщик",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 260,
+    "ru": "Единый стандарт",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 261,
+    "ru": "Ещё одна смена",
+    "files": [
+      "city-results-ui.ts",
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 262,
+    "ru": "Ждёт арендатора",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 263,
+    "ru": "ЖЕЛЕЗНАЯ ДОРОГА",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 264,
+    "ru": "Железнодорожная сеть",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 265,
+    "ru": "Железнодорожник",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 266,
+    "ru": "Железнодорожный альянс",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 267,
+    "ru": "Железнодорожный узел",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 268,
+    "ru": "Живой поток",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 269,
+    "ru": "Жилой квартал",
+    "files": [
+      "city-core.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 270,
+    "ru": "за вид",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 271,
+    "ru": "За готовый заказ получишь деньги.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 272,
+    "ru": "за одну смену",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 273,
+    "ru": "за уровень.",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 274,
+    "ru": "Завершает цель, если осталось менее 2,5% работы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 275,
+    "ru": "Завершение прямой цели передаёт 16% работы клика ещё одной цели",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 276,
+    "ru": "ЗАВЕРШЁННЫХ ГЛАВ",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 277,
+    "ru": "завершено",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 278,
+    "ru": "Завершено:",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 279,
+    "ru": "Заверши",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 280,
+    "ru": "Заверши 12 заказов за одну полную смену",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 281,
+    "ru": "Заверши две колонны — все шесть отмеченных машин.",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 282,
+    "ru": "Заверши заказ: бригады +30% на 6 секунд.",
+    "files": [
+      "city-events.ts"
+    ]
+  },
+  {
+    "i": 283,
+    "ru": "Заверши попаданиями 4 заказа «",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 284,
+    "ru": "Заверши три доставки: +25% к их сумме.",
+    "files": [
+      "city-events.ts"
+    ]
+  },
+  {
+    "i": 285,
+    "ru": "Заверши три инкассаторских заказа.",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 286,
+    "ru": "Заверши этот заказ",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 287,
+    "ru": "Завершить смену",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 288,
+    "ru": "Заводские стандарты",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 289,
+    "ru": "Заводской сервис",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 290,
+    "ru": "заказ",
+    "files": [
+      "city-special.ts"
+    ]
+  },
+  {
+    "i": 291,
+    "ru": "Заказ готов! Теперь машины движутся. Удерживай и веди круг вслед за выбранной машиной. Полная шкала приносит деньги и опыт.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 292,
+    "ru": "заказа",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 293,
+    "ru": "заказов",
+    "files": [
+      "city-challenges-ui.ts",
+      "city-main.ts",
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 294,
+    "ru": "заказов ·",
+    "files": [
+      "city-challenges.ts"
+    ]
+  },
+  {
+    "i": 295,
+    "ru": "заказов · VIP",
+    "files": [
+      "city-challenges.ts"
+    ]
+  },
+  {
+    "i": 296,
+    "ru": "заказов, два VIP и сервисный фургон. Не более одного наказания.",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 297,
+    "ru": "заказов. Два патруля. Ни одного наказания.",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 298,
+    "ru": "Закрытие маршрута",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 299,
+    "ru": "Закрыто",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 300,
+    "ru": "Замена списывает стоимость новой машины. Прежняя машина покинет парк без возврата стоимости.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 301,
+    "ru": "Заменить",
+    "files": [
+      "city-garage-ui.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 302,
+    "ru": "Заменить за",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 303,
+    "ru": "занятых мест",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 304,
+    "ru": "занятых мест · доход между сменами",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 305,
+    "ru": "Запад",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 306,
+    "ru": "Запас времени",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 307,
+    "ru": "Запас команды",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 308,
+    "ru": "Запас оператора",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 309,
+    "ru": "Запас сверхурочных",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 310,
+    "ru": "Запас терминала",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 311,
+    "ru": "Заправка +",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 312,
+    "ru": "Заправлен",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 313,
+    "ru": "Заправляй → улучшай → зарабатывай больше",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 314,
+    "ru": "ЗАПРАВЛЯЙ И ЗАРАБАТЫВАЙ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 315,
+    "ru": "Заправляй одну машину: каждый третий точный клик сильнее.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 316,
+    "ru": "заработано",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 317,
+    "ru": "Заработано парком",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 318,
+    "ru": "заработка",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 319,
+    "ru": "Заработок зачислен.",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 320,
+    "ru": "Заработок и предложения улучшений",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 321,
+    "ru": "Заработок сохранён. Вернись к результату и купи первый ранг силы за 9 ₽. Покупка повысит работу за попадание с 1 до 1,5.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 322,
+    "ru": "Заработок этой главы",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 323,
+    "ru": "Звук включён",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 324,
+    "ru": "Звук выключен",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 325,
+    "ru": "Звук и подсказки",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 326,
+    "ru": "Звуки меню",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 327,
+    "ru": "Зелёная волна",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 328,
+    "ru": "и бонусы",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 329,
+    "ru": "и новый контракт",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 330,
+    "ru": "Играй в своём ритме.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 331,
+    "ru": "из",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 332,
+    "ru": "Изменения поддержки начнут действовать со следующей смены.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 333,
+    "ru": "изучено",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 334,
+    "ru": "Изучено",
+    "files": [
+      "city-main.ts",
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 335,
+    "ru": "Изучи «Городской сервис», затем «Гаражный парк» за 300 ₽. В отдельной ветке — места, договоры аренды и новые классы машин.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 336,
+    "ru": "Изучи бонус, затем выбери его в слоте ниже",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 337,
+    "ru": "Изучить",
+    "files": [
+      "city-network-ui.ts",
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 338,
+    "ru": "Импульсная сеть",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 339,
+    "ru": "Имя города",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 340,
+    "ru": "Индустриальная сеть",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 341,
+    "ru": "Индустриальный альянс",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 342,
+    "ru": "Инструменты",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 343,
+    "ru": "Интенсивность",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 344,
+    "ru": "Интервал помощника",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 345,
+    "ru": "Интервал потока",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 346,
+    "ru": "Интермодальная сеть",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 347,
+    "ru": "ИСПЫТАНИЕ · 30 СЕКУНД",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 348,
+    "ru": "Испытание пройдено",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 349,
+    "ru": "ИСПЫТАНИЕ СЛУЖБЫ",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 350,
+    "ru": "Испытания служб",
+    "files": [
+      "city-challenges-ui.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 351,
+    "ru": "Исходная сборка без специализации",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 352,
+    "ru": "Итоговый бонус",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 353,
+    "ru": "ищи группу",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 354,
+    "ru": "к дальности цепи",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 355,
+    "ru": "к денежному бонусу контракта",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 356,
+    "ru": "К испытаниям",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 357,
+    "ru": "к итоговому заработку при полном завершении смены",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 358,
+    "ru": "к множителю критического клика",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 359,
+    "ru": "к прошлой смене в этом районе",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 360,
+    "ru": "к радиусу зоны клика",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 361,
+    "ru": "к радиусу клика",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 362,
+    "ru": "К смене",
+    "files": [
+      "city-challenges-ui.ts",
+      "city-main.ts",
+      "city-passport-ui.ts"
+    ]
+  },
+  {
+    "i": 363,
+    "ru": "к стартовому радиуса",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 364,
+    "ru": "к стартовому радиусу",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 365,
+    "ru": "Каждое",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 366,
+    "ru": "Каждое восьмое попадание наносит +0,4 работы в двойном радиусе",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 367,
+    "ru": "Каждое двенадцатое попадание наносит +0,3 работы всему полю",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 368,
+    "ru": "Каждое шестое попадание наносит 15% силы ещё одной цели",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 369,
+    "ru": "Каждый десятый попавший клик наносит +0,6 работы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 370,
+    "ru": "Каждый престиж навсегда усиливает клики, бригады и базовую оплату на 8%. Бонусы складываются. За главу можно получить до 24 чертежей для постоянных улучшений.",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 371,
+    "ru": "Как будет работать твой город?",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 372,
+    "ru": "Как играть",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 373,
+    "ru": "Как работает парк?",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 374,
+    "ru": "Как тебе удобнее играть?",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 375,
+    "ru": "Какой город продолжим?",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 376,
+    "ru": "Капитал",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 377,
+    "ru": "Капитал оператора",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 378,
+    "ru": "Капитал сети",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 379,
+    "ru": "карта закрыта",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 380,
+    "ru": "Карьерный самосвал",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 381,
+    "ru": "Касание патруля кругом: радиус 1 на пять секунд.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 382,
+    "ru": "Каскад",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 383,
+    "ru": "Катер",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 384,
+    "ru": "квадр.",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 385,
+    "ru": "Квалификация района",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 386,
+    "ru": "Клиентская база",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 387,
+    "ru": "Клик · Развитие · Новая смена",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 388,
+    "ru": "Клик ×1,25 · каждое третье точное попадание по одной цели — двойная работа · бригады ×0,75",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 389,
+    "ru": "кликов",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 390,
+    "ru": "Коллективный сервис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 391,
+    "ru": "Колонна доставки",
+    "files": [
+      "city-challenge-model.ts",
+      "city-special.ts"
+    ]
+  },
+  {
+    "i": 392,
+    "ru": "Колонна доставки: три отмеченные машины, +25% при завершении всей группы. Вне автомобильных маршрутов используются местные суда, самолёты и составы.",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 393,
+    "ru": "Команда районов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 394,
+    "ru": "Коммерческий автопарк",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 395,
+    "ru": "Континентальная связь",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 396,
+    "ru": "контракт",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 397,
+    "ru": "контракт колонны",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 398,
+    "ru": "Контракт меняется каждую смену. Награда — за полное завершение смены; за пропуск штрафа нет.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 399,
+    "ru": "Контракт: +",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 400,
+    "ru": "Контрактная академия",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 401,
+    "ru": "Контрактная школа",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 402,
+    "ru": "Контрактный архив",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 403,
+    "ru": "Контракты",
+    "files": [
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 404,
+    "ru": "Контракты регионов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 405,
+    "ru": "Контракты сети",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 406,
+    "ru": "Контракты смены",
+    "files": [
+      "city-network-ui.ts",
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 407,
+    "ru": "Концентрация",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 408,
+    "ru": "Копии отличаются. Обе сохранятся в резерве на этом устройстве.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 409,
+    "ru": "Короткая подсказка о новой возможности",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 410,
+    "ru": "Короткие остановки на пассажирском маршруте",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 411,
+    "ru": "Корпоративные рейсы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 412,
+    "ru": "Корпоративный капитал",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 413,
+    "ru": "Крит",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 414,
+    "ru": "критического шанса",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 415,
+    "ru": "Круглосуточная сеть",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 416,
+    "ru": "Крупный оператор",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 417,
+    "ru": "Купить несколько уровней",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 418,
+    "ru": "Куплено",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 419,
+    "ru": "Лёгкий сервис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 420,
+    "ru": "Легковой",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 421,
+    "ru": "Лимит сверхурочных",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 422,
+    "ru": "лиц.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 423,
+    "ru": "Лицензии: 2 на уровне 10 каждого района, ещё по 1 на уровнях 15, 20, 25, 30, 35 и 40. Повторное достижение после престижа не выдаёт их снова. Протокол работает только в выбранном слоте.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 424,
+    "ru": "лицензий",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 425,
+    "ru": "лицензий. Получай их за уровни районов.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 426,
+    "ru": "Логистика",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 427,
+    "ru": "Логистический союз",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 428,
+    "ru": "Логистический терминал",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 429,
+    "ru": "Лучший результат:",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 430,
+    "ru": "м",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 431,
+    "ru": "м дальности цепи",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 432,
+    "ru": "Магистраль",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 433,
+    "ru": "Магистральная связь",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 434,
+    "ru": "Максим",
+    "files": [
+      "city-mentor-model.ts"
+    ]
+  },
+  {
+    "i": 435,
+    "ru": "Максим — диспетчер",
+    "files": [
+      "city-mentor-model.ts"
+    ]
+  },
+  {
+    "i": 436,
+    "ru": "Максимальный ранг",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 437,
+    "ru": "Максимальный уровень",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 438,
+    "ru": "Максимум +",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 439,
+    "ru": "Максимум недоступен",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 440,
+    "ru": "Маневровый путь с рабочими паузами",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 441,
+    "ru": "Маневровый тепловоз",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 442,
+    "ru": "маршрут открыт",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 443,
+    "ru": "Маршрут с остановками",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 444,
+    "ru": "Массовое обслуживание",
+    "files": [
+      "city-challenges-ui.ts",
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 445,
+    "ru": "массовый бонус ×1,6",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 446,
+    "ru": "Массовый договор",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 447,
+    "ru": "Массовый сервис",
+    "files": [
+      "city-catalog.ts",
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 448,
+    "ru": "Мастер города",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 449,
+    "ru": "Мастер насоса",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 450,
+    "ru": "Мастерство",
+    "files": [
+      "city-catalog.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 451,
+    "ru": "Мастерство транспорта,",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 452,
+    "ru": "мастерство транспорта, общий заработок, чертежи, постоянное дерево, сборки, открытые службы и их эмблемы.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 453,
+    "ru": "машин колонны",
+    "files": [
+      "city-challenges.ts"
+    ]
+  },
+  {
+    "i": 454,
+    "ru": "Машина для бокса",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 455,
+    "ru": "Машина заменена. Доход парка обновлён.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 456,
+    "ru": "Машина покинет парк. Её стоимость не возвращается. Бокс станет свободным.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 457,
+    "ru": "Машина размещена. Пассивный доход уже идёт.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 458,
+    "ru": "Машина убрана. Бокс свободен.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 459,
+    "ru": "машинами и доходом",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 460,
+    "ru": "Машины приносят доход сами",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 461,
+    "ru": "Машины работают, пока ты развиваешь город",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 462,
+    "ru": "Мегаполис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 463,
+    "ru": "Медалей городских служб",
+    "files": [
+      "city-passport-ui.ts"
+    ]
+  },
+  {
+    "i": 464,
+    "ru": "медалей за разные способы обслуживания. Выполняй условия за одну полную смену. Медали остаются после престижа.",
+    "files": [
+      "city-passport-ui.ts"
+    ]
+  },
+  {
+    "i": 465,
+    "ru": "Медали служб",
+    "files": [
+      "city-main.ts",
+      "city-passport-ui.ts"
+    ]
+  },
+  {
+    "i": 466,
+    "ru": "Медаль получена",
+    "files": [
+      "city-passport-ui.ts"
+    ]
+  },
+  {
+    "i": 467,
+    "ru": "Медленный водный маршрут вокруг причалов",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 468,
+    "ru": "Медленный грузовой рейс",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 469,
+    "ru": "Медленный карьерный рейс",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 470,
+    "ru": "Межрегиональный опыт",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 471,
+    "ru": "Меню",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 472,
+    "ru": "Мест в потоке",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 473,
+    "ru": "Мест на поле",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 474,
+    "ru": "места для транспорта на поле",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 475,
+    "ru": "места на поле",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 476,
+    "ru": "Места:",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 477,
+    "ru": "место для транспорта",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 478,
+    "ru": "Микроавтобус",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 479,
+    "ru": "мин при текущем доходе",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 480,
+    "ru": "минуты.",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 481,
+    "ru": "Мировой охват",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 482,
+    "ru": "млн",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 483,
+    "ru": "млрд",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 484,
+    "ru": "Множитель аренды: ×",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 485,
+    "ru": "Множитель крита",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 486,
+    "ru": "множителя крита",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 487,
+    "ru": "множителя критического клика",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 488,
+    "ru": "Мобильный насос",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 489,
+    "ru": "Можно изучить",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 490,
+    "ru": "Можно продолжить без входа. Город сохранён на устройстве.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 491,
+    "ru": "Мой город",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 492,
+    "ru": "Морская служба",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 493,
+    "ru": "Морской терминал",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 494,
+    "ru": "Мотоцикл",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 495,
+    "ru": "Мощный крит",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 496,
+    "ru": "Музыка",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 497,
+    "ru": "Музыка временно недоступна. Остальные звуки работают.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 498,
+    "ru": "Музыка: Chills — Holizna · CC0",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 499,
+    "ru": "На 1 попадание короче цикл разряда, волн, дронов и бригад",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 500,
+    "ru": "На 1 попадание короче циклы эффектов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 501,
+    "ru": "На 1 попадание короче циклы эффектов за ранг",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 502,
+    "ru": "На 10% короче интервал помощника",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 503,
+    "ru": "На 10% мягче рост прочности; предел 60%",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 504,
+    "ru": "На 12% короче интервал помощника",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 505,
+    "ru": "На 15% быстрее интервал помощника",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 506,
+    "ru": "На 20% быстрее интервал помощника",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 507,
+    "ru": "На 4% мягче рост прочности районов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 508,
+    "ru": "На 4% мягче рост прочности с уровнем района; общий предел 60%",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 509,
+    "ru": "На 6% быстрее появление",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 510,
+    "ru": "На 6% мягче рост прочности района за ранг",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 511,
+    "ru": "На 6% мягче рост прочности района; общий предел 60%",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 512,
+    "ru": "На 6% мягче рост прочности; предел 60%",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 513,
+    "ru": "На 7% короче интервал появления",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 514,
+    "ru": "На 8% быстрее помощник",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 515,
+    "ru": "На 8% дешевле машины для гаражей; предел 24%",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 516,
+    "ru": "На 8% мягче рост прочности; предел 60%",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 517,
+    "ru": "На смене — патруль",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 518,
+    "ru": "На уровне",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 519,
+    "ru": "На уровне 10 откроются протоколы — ещё один способ усилить сборку.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 520,
+    "ru": "Навык «Коммерческий автопарк»",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 521,
+    "ru": "навыки и открытия. Уже купленная сила будет зачтена; одноразовая помощь с таймером не повторяется.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 522,
+    "ru": "НАГРАДА ПРЕСТИЖА",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 523,
+    "ru": "Награда:",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 524,
+    "ru": "Награды — эмблемы и новые контракты. Деньги и уровни города здесь не начисляются. Попытки бесплатны.",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 525,
+    "ru": "награды за каждую ступень мастерства",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 526,
+    "ru": "Надёжная доставка",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 527,
+    "ru": "Надёжный причал",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 528,
+    "ru": "Надёжный сервис",
+    "files": [
+      "city-logistics.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 529,
+    "ru": "нажатий",
+    "files": [
+      "city-challenges.ts"
+    ]
+  },
+  {
+    "i": 530,
+    "ru": "Нажимай рядом с отмеченной целью. Работает весь круг, а не только его центр.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 531,
+    "ru": "Нажми «",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 532,
+    "ru": "Нажми «Улучшить» у силы клика. Первый ранг стоит 9 ₽ и повышает работу за попадание с 1 до 1,5. Покупка действует со следующей смены.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 533,
+    "ru": "Нажми по машине, чтобы назначить приоритет. Отпусти кнопку: удержание тоже расходует нажатия.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 534,
+    "ru": "Наземный экипаж",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 535,
+    "ru": "Назначай цель кликом. Бригады помогают сами.",
+    "files": [
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 536,
+    "ru": "Назначение парка изменено.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 537,
+    "ru": "назначь цель кликом",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 538,
+    "ru": "наказаний",
+    "files": [
+      "city-challenges-ui.ts",
+      "city-challenges.ts"
+    ]
+  },
+  {
+    "i": 539,
+    "ru": "Наказаний:",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 540,
+    "ru": "Накопи ещё",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 541,
+    "ru": "накопленных чертежей и постоянное дерево сохранятся. Логистическая сеть, её лицензии, медали, испытания и эмблемы служб также сохранятся.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 542,
+    "ru": "Накрой кругом отмеченную цель",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 543,
+    "ru": "Накрой отмеченный транспорт кругом",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 544,
+    "ru": "Накрой транспорт кругом",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 545,
+    "ru": "Накрывай кругом три машины: группа заправляется быстрее.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 546,
+    "ru": "Накрывай транспорт кругом и завершай заказы.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 547,
+    "ru": "Накрывай три цели: группа получает больше работы.",
+    "files": [
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 548,
+    "ru": "Напор насоса",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 549,
+    "ru": "НАПРАВЛЕНИЙ /",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 550,
+    "ru": "Наследие автоматики",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 551,
+    "ru": "Наследие академии",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 552,
+    "ru": "Наследие капитала",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 553,
+    "ru": "Наследие насоса",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 554,
+    "ru": "Наследие смены",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 555,
+    "ru": "Насосная станция",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 556,
+    "ru": "настрой свою сборку",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 557,
+    "ru": "Начало ветки",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 558,
+    "ru": "Начальный режим",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 559,
+    "ru": "Начать",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 560,
+    "ru": "Начать испытание",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 561,
+    "ru": "Начать новую главу",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 562,
+    "ru": "Начать обучение",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 563,
+    "ru": "Начать смену",
+    "files": [
+      "city-main.ts",
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 564,
+    "ru": "Не касайся его кругом, даже при удержании. Ошибка сужает радиус до 1 на пять секунд и временно отключает цепи и волны. Бригады безопасны. Деньги не отнимаются.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 565,
+    "ru": "Не касайся патруля кругом. Ошибка: радиус 1 на 5 секунд.",
+    "files": [
+      "city-events.ts"
+    ]
+  },
+  {
+    "i": 566,
+    "ru": "Не удалось выгрузить данные:",
+    "files": [
+      "city-recovery-ui.ts"
+    ]
+  },
+  {
+    "i": 567,
+    "ru": "Не удалось загрузить звук. Обнови страницу.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 568,
+    "ru": "Не удалось загрузить изображения.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 569,
+    "ru": "Не удалось записать копию. Исходные данные остаются в резерве.",
+    "files": [
+      "city-recovery.ts"
+    ]
+  },
+  {
+    "i": 570,
+    "ru": "Не удалось записать резервную копию. Выбор пока не применён.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 571,
+    "ru": "Не удалось открыть сохранение.",
+    "files": [
+      "city-recovery-ui.ts"
+    ]
+  },
+  {
+    "i": 572,
+    "ru": "Не удалось прочитать прогресс. Исходные данные сохранены.",
+    "files": [
+      "city-storage.ts"
+    ]
+  },
+  {
+    "i": 573,
+    "ru": "Не удалось сохранить действие.",
+    "files": [
+      "city-storage.ts"
+    ]
+  },
+  {
+    "i": 574,
+    "ru": "Не удалось сохранить исходные данные. Восстановление остановлено.",
+    "files": [
+      "city-recovery.ts"
+    ]
+  },
+  {
+    "i": 575,
+    "ru": "Не удалось сохранить обновлённый прогресс.",
+    "files": [
+      "city-storage.ts"
+    ]
+  },
+  {
+    "i": 576,
+    "ru": "Не удалось сохранить показ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 577,
+    "ru": "Не удалось сохранить рекламный запрос",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 578,
+    "ru": "Неверный профиль испытания",
+    "files": [
+      "city-challenges.ts"
+    ]
+  },
+  {
+    "i": 579,
+    "ru": "Несколько бригад",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 580,
+    "ru": "НОВАЯ ВОЗМОЖНОСТЬ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 581,
+    "ru": "Новая глава",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 582,
+    "ru": "Новая глава города",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 583,
+    "ru": "Новая глава началась.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 584,
+    "ru": "Новая машина:",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 585,
+    "ru": "новая цель каждые 4 секунды",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 586,
+    "ru": "Новая цель на уровне",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 587,
+    "ru": "Новые заказы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 588,
+    "ru": "Новые маршруты",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 589,
+    "ru": "Новые медали",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 590,
+    "ru": "Новый транспорт со следующей смены:",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 591,
+    "ru": "Новый уровень после смены",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 592,
+    "ru": "Новых узлов:",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 593,
+    "ru": "Ночная смена",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 594,
+    "ru": "Ночной маршрут",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 595,
+    "ru": "Нужно выполнить денежную цель, открыть аэропорт и развить карту до нужного уровня в этой главе. Перед сбросом увидишь точную награду и потери. Мастерство, службы, протоколы и постоянные навыки остаются. Первые сбросы открывают новые сектора дерева.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 596,
+    "ru": "Нужны связанные узлы",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 597,
+    "ru": "Облачная копия повреждена. Твой город на устройстве сохранён.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 598,
+    "ru": "Обмен опытом",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 599,
+    "ru": "Оборудование сети",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 600,
+    "ru": "Обслужено",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 601,
+    "ru": "Обслуживай транспорт — район растёт",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 602,
+    "ru": "Обучение",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 603,
+    "ru": "Общая бригада",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 604,
+    "ru": "Общая диспетчерская",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 605,
+    "ru": "Общая синхронизация",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 606,
+    "ru": "Общественный сервис",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 607,
+    "ru": "Общий охват",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 608,
+    "ru": "Общий периметр",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 609,
+    "ru": "Общий ритм",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 610,
+    "ru": "Общий стандарт",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 611,
+    "ru": "Объединённая бригада",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 612,
+    "ru": "Объединённые службы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 613,
+    "ru": "Объём работы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 614,
+    "ru": "Обычная смена начинается с 10 секунд. Время увеличивается навыками. На результате можно купить один или несколько рангов; покупка всегда требует твоего нажатия. Прирост и полная цена показаны до покупки.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 615,
+    "ru": "Обычный режим. Нажимай по любой машине.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 616,
+    "ru": "Одним кликом легче накрыть несколько машин.",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 617,
+    "ru": "Одного касания недостаточно: шкала должна заполниться. Нажми «Ещё одна смена» и удерживай одну цель. Учебные попадания не создают отдельную валюту или дополнительную награду.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 618,
+    "ru": "Односторонний поток по полосам",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 619,
+    "ru": "Ожидание",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 620,
+    "ru": "Окупится примерно за",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 621,
+    "ru": "Оплата",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 622,
+    "ru": "Оплата ×3. Половина работы в центре корпуса: ещё +25%.",
+    "files": [
+      "city-events.ts"
+    ]
+  },
+  {
+    "i": 623,
+    "ru": "Оплата 4% выполненной доли оставшихся заказов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 624,
+    "ru": "Оплата 6% выполненной доли незавершённых заказов в конце полной смены; предел 30%",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 625,
+    "ru": "оплаты",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 626,
+    "ru": "оплаты в конце смены",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 627,
+    "ru": "оплаты в последние 3 секунды",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 628,
+    "ru": "оплаты выполненной доли оставшихся заказов; предел 30%",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 629,
+    "ru": "оплаты грузовиков, поездов и промышленной техники.",
+    "files": [
+      "city-projects.ts"
+    ]
+  },
+  {
+    "i": 630,
+    "ru": "оплаты за каждую завершённую цель; предел 20 целей",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 631,
+    "ru": "оплаты за каждые 10 попаданий; предел 10 ступеней",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 632,
+    "ru": "оплаты за каждые 8 изученных узлов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 633,
+    "ru": "оплаты за ранг",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 634,
+    "ru": "оплаты за ранг мастерства",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 635,
+    "ru": "оплаты за ступень мастерства",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 636,
+    "ru": "оплаты за ступень района",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 637,
+    "ru": "оплаты за уровень района после первого; до 20 уровней",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 638,
+    "ru": "оплаты за уровень района после первого; предел 20 уровней",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 639,
+    "ru": "оплаты завершений",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 640,
+    "ru": "оплаты завершений помощника",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 641,
+    "ru": "оплаты заказов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 642,
+    "ru": "оплаты легкового транспорта и автобусов.",
+    "files": [
+      "city-projects.ts"
+    ]
+  },
+  {
+    "i": 643,
+    "ru": "оплаты массовых завершений",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 644,
+    "ru": "оплаты особых рейсов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 645,
+    "ru": "оплаты первых 5 заказов",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 646,
+    "ru": "оплаты первых 5 заказов смены",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 647,
+    "ru": "оплаты при завершении нескольких целей одним кликом",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 648,
+    "ru": "оплаты при массовом завершении",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 649,
+    "ru": "оплаты прямого завершения точным кликом",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 650,
+    "ru": "Оптовые договоры",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 651,
+    "ru": "Опыт связи",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 652,
+    "ru": "Опыт экипажей",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 653,
+    "ru": "опыта",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 654,
+    "ru": "опыта за контракт смены",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 655,
+    "ru": "опыта района",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 656,
+    "ru": "опыта района за завершённый заказ",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 657,
+    "ru": "опыта района за ранг",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 658,
+    "ru": "опыта районов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 659,
+    "ru": "Опытная рука",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 660,
+    "ru": "Опытная смена",
+    "files": [
+      "city-logistics.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 661,
+    "ru": "Основатель сервиса",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 662,
+    "ru": "Основной город сохраняется. Награда за первое прохождение выдаётся один раз.",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 663,
+    "ru": "Особые рейсы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 664,
+    "ru": "Особые рейсы — после первого престижа",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 665,
+    "ru": "Особый клиент",
+    "files": [
+      "city-challenge-model.ts",
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 666,
+    "ru": "Особый тариф",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 667,
+    "ru": "осталось",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 668,
+    "ru": "Отдельные забеги · постоянные награды",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 669,
+    "ru": "ОТДЕЛЬНЫЕ ЗАБЕГИ · ПОСТОЯННЫЕ ОТКРЫТИЯ",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 670,
+    "ru": "Отзвук",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 671,
+    "ru": "Откроется на уровне",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 672,
+    "ru": "Откроется на уровне 5",
+    "files": [
+      "city-network-ui.ts",
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 673,
+    "ru": "Откроется позже",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 674,
+    "ru": "Открой карту «Аэропорт»",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 675,
+    "ru": "Открой новый район",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 676,
+    "ru": "Открой парковки в ветке «Гаражи»",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 677,
+    "ru": "Открой цепи, эхо, дронов и автоматические бригады в дереве.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 678,
+    "ru": "Откроются на уровне 10",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 679,
+    "ru": "Открываем видео…",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 680,
+    "ru": "Открывает внедорожники, грузовики и промышленную технику в парке",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 681,
+    "ru": "Открывает парк и 2 парковочных места",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 682,
+    "ru": "Открылся новый район",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 683,
+    "ru": "Открыт",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 684,
+    "ru": "Открыт аэропорт",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 685,
+    "ru": "Открыта эмблема «",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 686,
+    "ru": "Открытие смены",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 687,
+    "ru": "открыто навсегда\">",
+    "files": [
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 688,
+    "ru": "Открыты 57 обычных, первые 48 постоянных узлов и особые рейсы.",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 689,
+    "ru": "Открыты ещё 57 обычных, 24 постоянных узла и первые испытания служб.",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 690,
+    "ru": "Открыты испытания ценного груза и городской экзамен.",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 691,
+    "ru": "Открыты последние 24 постоянных узла, колонны и испытание диспетчера.",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 692,
+    "ru": "Открытые модели и выплаты",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 693,
+    "ru": "Открыть",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 694,
+    "ru": "Открыть ветку гаражей",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 695,
+    "ru": "Открыть дерево",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 696,
+    "ru": "Открыть коммерческий автопарк",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 697,
+    "ru": "Открыть парк: 2 места",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 698,
+    "ru": "Открыть протоколы",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 699,
+    "ru": "Отменить выбор",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 700,
+    "ru": "Оформление служб",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 701,
+    "ru": "Охват",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 702,
+    "ru": "Ошибка сохранения. Обнови страницу.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 703,
+    "ru": "Параллельный сервис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 704,
+    "ru": "Парк оборудования",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 705,
+    "ru": "Парковочные боксы",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 706,
+    "ru": "парковочных места",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 707,
+    "ru": "парковочных места, максимум 12",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 708,
+    "ru": "Пассажирский паром",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 709,
+    "ru": "Пассажирский путь с остановками",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 710,
+    "ru": "Пассажирский узел",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 711,
+    "ru": "Пассажирский центр",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 712,
+    "ru": "Пассажирский экспресс",
+    "files": [
+      "city-projects.ts"
+    ]
+  },
+  {
+    "i": 713,
+    "ru": "ПАССАЖИРЫ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 714,
+    "ru": "Патруль",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 715,
+    "ru": "Патруль · не нажимай",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 716,
+    "ru": "Патруль: радиус 1 на 5 секунд",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 717,
+    "ru": "Пауза",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 718,
+    "ru": "Первая доставка",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 719,
+    "ru": "Первая награда — от 6 чертежей.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 720,
+    "ru": "Первая смена в этом районе в текущей главе",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 721,
+    "ru": "Первое усиление — сила клика",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 722,
+    "ru": "Первые два бокса — через дерево.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 723,
+    "ru": "ПЕРВЫЕ ШАГИ ·",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 724,
+    "ru": "Первые шаги пройдены. На уровне 3 откроются контракты.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 725,
+    "ru": "Первый класс",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 726,
+    "ru": "Первый периметр",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 727,
+    "ru": "первый свободный бокс",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 728,
+    "ru": "Перед сменой рядом с опытом района появляется цель. Выполни её и дождись конца таймера: получишь +20% оплаты и 3 опыта. Досрочное завершение не даёт бонус контракта. За пропуск штрафа нет.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 729,
+    "ru": "Передача",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 730,
+    "ru": "Переработка",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 731,
+    "ru": "Перераспределить постоянное дерево бесплатно. Вернутся",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 732,
+    "ru": "Перетаскивай поле",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 733,
+    "ru": "Пикап",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 734,
+    "ru": "Плавная анимация заправки включена.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 735,
+    "ru": "Плавная дуга на воде",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 736,
+    "ru": "Плавное движение по городской полосе",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 737,
+    "ru": "План района",
+    "files": [
+      "city-logistics.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 738,
+    "ru": "План смены",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 739,
+    "ru": "Планировщик",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 740,
+    "ru": "По расписанию",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 741,
+    "ru": "Повторить",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 742,
+    "ru": "Повторить загрузку",
+    "files": [
+      "city-main.ts",
+      "city-recovery-ui.ts"
+    ]
+  },
+  {
+    "i": 743,
+    "ru": "Повторить подключение облака",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 744,
+    "ru": "Повторная подача",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 745,
+    "ru": "повторного попадания",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 746,
+    "ru": "Повторное обучение доступно между сменами.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 747,
+    "ru": "Повторное обучение сохранит твои",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 748,
+    "ru": "Повысить",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 749,
+    "ru": "Подготавливаем город…",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 750,
+    "ru": "Подготавливаем изображения…",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 751,
+    "ru": "Поддержка клика",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 752,
+    "ru": "Подключение пока недоступно. Прогресс сохранён на устройстве.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 753,
+    "ru": "Подробности смены",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 754,
+    "ru": "Подсказки отключены. Обучение можно повторить внизу экрана.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 755,
+    "ru": "Поздний экипаж",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 756,
+    "ru": "Позже",
+    "files": [
+      "city-main.ts",
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 757,
+    "ru": "Пока закрыт",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 758,
+    "ru": "Пока нет доступной покупки. Начни следующую смену и накопи на улучшение.",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 759,
+    "ru": "Показать",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 760,
+    "ru": "Показать весь транспорт",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 761,
+    "ru": "Показать только открытый транспорт",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 762,
+    "ru": "Показать цель",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 763,
+    "ru": "покинули район",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 764,
+    "ru": "Покупка доступна после смены.",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 765,
+    "ru": "Покупки после смены",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 766,
+    "ru": "Полицейский патруль",
+    "files": [
+      "city-special.ts"
+    ]
+  },
+  {
+    "i": 767,
+    "ru": "Полная аренда",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 768,
+    "ru": "Полное дерево",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 769,
+    "ru": "Получить",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 770,
+    "ru": "Помощник",
+    "files": [
+      "city-catalog.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 771,
+    "ru": "Помощник:",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 772,
+    "ru": "Понятно",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 773,
+    "ru": "Понятно · начать",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 774,
+    "ru": "Попаданий до бригады",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 775,
+    "ru": "Попаданий до волны",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 776,
+    "ru": "Попаданий до дрона",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 777,
+    "ru": "Попаданий до разряда",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 778,
+    "ru": "попаданий подряд",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 779,
+    "ru": "Попади",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 780,
+    "ru": "Попади по корпусу. Цепи и массовые эффекты скоро вернутся.",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 781,
+    "ru": "Попади по транспорту",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 782,
+    "ru": "Пополнить автопарк",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 783,
+    "ru": "Попробовать",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 784,
+    "ru": "Попробуем ещё раз",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 785,
+    "ru": "Попробуем закончить один заказ",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 786,
+    "ru": "Попытка завершена",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 787,
+    "ru": "Портовая команда",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 788,
+    "ru": "Портовый сервис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 789,
+    "ru": "ПОСЛЕ",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 790,
+    "ru": "После возвращения — 50% дохода за время отсутствия, максимум 8 часов. При престиже весь парк сбрасывается.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 791,
+    "ru": "После второго престижа",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 792,
+    "ru": "После завершения смены",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 793,
+    "ru": "После заказа начнутся обычные 10 секунд.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 794,
+    "ru": "После первого престижа",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 795,
+    "ru": "После смены выбери улучшение",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 796,
+    "ru": "После третьего престижа",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 797,
+    "ru": "Последний заказ",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 798,
+    "ru": "Последний рывок",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 799,
+    "ru": "Последняя миля",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 800,
+    "ru": "Последняя подача",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 801,
+    "ru": "Последняя смена",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 802,
+    "ru": "Посмотреть условия",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 803,
+    "ru": "Поставщик техники",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 804,
+    "ru": "ПОСТОЯННАЯ ЛОГИСТИЧЕСКАЯ СЕТЬ",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 805,
+    "ru": "ПОСТОЯННОЕ РАЗВИТИЕ / ГЛАВА",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 806,
+    "ru": "Постоянное улучшение изучено.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 807,
+    "ru": "Построено · ступень",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 808,
+    "ru": "Построй собственную комбинацию эффектов.",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 809,
+    "ru": "Поток",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 810,
+    "ru": "Поток транспорта на поле не меняется.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 811,
+    "ru": "Поточная мощность",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 812,
+    "ru": "потраченных чертежей.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 813,
+    "ru": "Почерк мастера",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 814,
+    "ru": "ПРАВИЛА ГОРОДА",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 815,
+    "ru": "Практика",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 816,
+    "ru": "Предел эффекта достигнут",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 817,
+    "ru": "Прежняя машина покинет парк без возврата стоимости.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 818,
+    "ru": "Премиальный сервис",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 819,
+    "ru": "премии за полную смену",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 820,
+    "ru": "Премиум-маршруты",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 821,
+    "ru": "премия +",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 822,
+    "ru": "Премия за смену",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 823,
+    "ru": "Премия оператора",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 824,
+    "ru": "Престиж",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 825,
+    "ru": "Престиж — добровольная новая глава",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 826,
+    "ru": "Престиж — поздний этап. За развитый город ты получишь чертежи для постоянного дерева.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 827,
+    "ru": "ПРЕСТИЖ / НОВАЯ ГЛАВА",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 828,
+    "ru": "ПРЕСТИЖ ГОТОВ",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 829,
+    "ru": "Престиж и постоянные улучшения",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 830,
+    "ru": "Пригородная сеть",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 831,
+    "ru": "ПРИМОРСК / ГЛАВА",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 832,
+    "ru": "Приоритет бригады",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 833,
+    "ru": "Приоритет бригады ·",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 834,
+    "ru": "Приоритетные заказы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 835,
+    "ru": "Приоритетный заказ",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 836,
+    "ru": "приоритетный контракт",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 837,
+    "ru": "Приоритетный сервис",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 838,
+    "ru": "Проверь усиление в следующей смене",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 839,
+    "ru": "Прогресс изменился в другой вкладке. Обнови страницу.",
+    "files": [
+      "city-main.ts",
+      "city-storage.ts"
+    ]
+  },
+  {
+    "i": 840,
+    "ru": "ПРОГРЕСС НА ДВУХ УСТРОЙСТВАХ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 841,
+    "ru": "Прогресс на устройстве · облако пока недоступно",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 842,
+    "ru": "Прогресс сохранён на устройстве",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 843,
+    "ru": "Прогресс сохранён на устройстве и в облаке",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 844,
+    "ru": "Продолжай обслуживать отмеченную цель.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 845,
+    "ru": "Продолжить",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 846,
+    "ru": "Проект главы · бесплатно между сменами",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 847,
+    "ru": "Проект главы выбран.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 848,
+    "ru": "ПРОЙДЕНО",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 849,
+    "ru": "Пройти обучение заново",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 850,
+    "ru": "Промзона",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 851,
+    "ru": "ПРОМЫШЛЕННОСТЬ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 852,
+    "ru": "Промышленный насос",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 853,
+    "ru": "Промышленный сервис",
+    "files": [
+      "city-catalog.ts",
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 854,
+    "ru": "Пропустить",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 855,
+    "ru": "Протокол «",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 856,
+    "ru": "Протокол изучен. Выбери его в свободном слоте.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 857,
+    "ru": "Протоколы",
+    "files": [
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 858,
+    "ru": "Протоколы сети",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 859,
+    "ru": "Протоколы усиливают сборку",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 860,
+    "ru": "Протоколы этого набора сохраняются автоматически",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 861,
+    "ru": "Прочный груз: работа ×2, оплата ×4.",
+    "files": [
+      "city-events.ts"
+    ]
+  },
+  {
+    "i": 862,
+    "ru": "Прямая доставка",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 863,
+    "ru": "Прямой грузовой путь",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 864,
+    "ru": "Работа бригад: +",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 865,
+    "ru": "Работа диспетчера",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 866,
+    "ru": "Работа за клик:",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 867,
+    "ru": "Работа на три пути",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 868,
+    "ru": "Работа по тяжёлой технике: +",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 869,
+    "ru": "Работа помощника",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 870,
+    "ru": "Работают сами или срабатывают от попаданий.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 871,
+    "ru": "работы",
+    "files": [
+      "city-garage-ui.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 872,
+    "ru": "работы · радиус",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 873,
+    "ru": "работы /",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 874,
+    "ru": "работы ближайшей цели за пределами круга",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 875,
+    "ru": "работы бригады",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 876,
+    "ru": "работы волны",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 877,
+    "ru": "работы волны каждого восьмого попадания",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 878,
+    "ru": "работы всему полю каждое двенадцатое попадание",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 879,
+    "ru": "работы всему полю периодически",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 880,
+    "ru": "работы всех служб и +8% опыта районов.",
+    "files": [
+      "city-projects.ts"
+    ]
+  },
+  {
+    "i": 881,
+    "ru": "работы дрона каждого шестого попадания",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 882,
+    "ru": "работы за клик",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 883,
+    "ru": "работы за ранг мастерства транспорта",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 884,
+    "ru": "работы за ступень мастерства",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 885,
+    "ru": "работы за ступень мастерства транспорта",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 886,
+    "ru": "работы и дохода во всех районах",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 887,
+    "ru": "работы и оплаты",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 888,
+    "ru": "работы и оплаты во всех районах",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 889,
+    "ru": "работы каждого десятого попадания",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 890,
+    "ru": "работы каждые",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 891,
+    "ru": "работы периодического разряда",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 892,
+    "ru": "работы по автобусам",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 893,
+    "ru": "работы по автобусам, грузовикам, судам и самолётам",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 894,
+    "ru": "работы по городскому транспорту",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 895,
+    "ru": "работы по грузовому транспорту",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 896,
+    "ru": "работы по железнодорожной технике",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 897,
+    "ru": "работы по железнодорожной технике за ранг",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 898,
+    "ru": "работы по катерам",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 899,
+    "ru": "работы по легковым и такси",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 900,
+    "ru": "работы по легковым, такси и мотоциклам",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 901,
+    "ru": "работы по пассажирским автобусам",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 902,
+    "ru": "работы по промышленной технике",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 903,
+    "ru": "работы по промышленной технике за ранг",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 904,
+    "ru": "работы по самолётам",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 905,
+    "ru": "работы по судам",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 906,
+    "ru": "работы по технике с базовой прочностью до 23",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 907,
+    "ru": "работы по тяжёлой технике",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 908,
+    "ru": "работы по фургонам и грузовикам",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 909,
+    "ru": "работы по цели с менее чем половиной прочности",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 910,
+    "ru": "работы помощника",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 911,
+    "ru": "работы помощника без кликов. Автоматизация: +15% оплаты приоритетной цели и передача приоритета",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 912,
+    "ru": "работы помощника без недавних попаданий",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 913,
+    "ru": "работы помощника без попаданий 2 секунды",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 914,
+    "ru": "работы помощника после недавнего попадания",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 915,
+    "ru": "работы помощника после попадания",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 916,
+    "ru": "работы соседней цели вне круга",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 917,
+    "ru": "работы. Удерживай рядом с этой целью до полной шкалы.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 918,
+    "ru": "Рабочий маршрут с остановками",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 919,
+    "ru": "Рабочий ритм",
+    "files": [
+      "city-catalog.ts",
+      "city-logistics.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 920,
+    "ru": "Радиус",
+    "files": [
+      "city-catalog.ts",
+      "city-main.ts",
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 921,
+    "ru": "Радиус ×1,35 · клик ×1,05 · три цели в круге — работа ×1,6",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 922,
+    "ru": "Радиус 1 ·",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 923,
+    "ru": "Радиус 1 · 5 с",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 924,
+    "ru": "радиуса",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 925,
+    "ru": "раз",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 926,
+    "ru": "раз подряд без промаха",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 927,
+    "ru": "Развитие города",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 928,
+    "ru": "Развитые маршруты",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 929,
+    "ru": "Развить город",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 930,
+    "ru": "Разгон серии",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 931,
+    "ru": "Разгрузка узла",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 932,
+    "ru": "Разместить",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 933,
+    "ru": "Размещай машины в боксах. Доход растёт вместе с городом. Выбери аренду или направь парк помогать своей сборке.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 934,
+    "ru": "Разряд",
+    "files": [
+      "city-catalog.ts",
+      "city-core.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 935,
+    "ru": "Район вырос: уровень",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 936,
+    "ru": "Район от уровня 3, смена от 20 секунд. Спецтранспорт занимает обычные места потока.",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 937,
+    "ru": "Район развит",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 938,
+    "ru": "Район стал сильнее",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 939,
+    "ru": "Район уровня",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 940,
+    "ru": "района",
+    "files": [
+      "city-passport-ui.ts"
+    ]
+  },
+  {
+    "i": 941,
+    "ru": "Районы открываются по заработку главы, а не по остатку в кошельке. Покупки не задерживают открытие. У каждой карты свой опыт: завершай заказы, чтобы повышать оплату и сложность.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 942,
+    "ru": "РАНГ",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 943,
+    "ru": "Ранний выезд",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 944,
+    "ru": "Ранняя бригада",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 945,
+    "ru": "Расписание бригад",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 946,
+    "ru": "Распределённый сервис",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 947,
+    "ru": "Расчёт автоматики",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 948,
+    "ru": "Расчётный центр",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 949,
+    "ru": "Региональная сеть",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 950,
+    "ru": "Региональный тариф",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 951,
+    "ru": "Регулярные рейсы",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 952,
+    "ru": "Резерв времени",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 953,
+    "ru": "Резерв диспетчера",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 954,
+    "ru": "Резерв франшизы",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 955,
+    "ru": "Резонанс",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 956,
+    "ru": "Резонанс клика",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 957,
+    "ru": "Резонанс районов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 958,
+    "ru": "Рейсовый тариф",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 959,
+    "ru": "Рейтинг города: ур.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 960,
+    "ru": "Рекомендуем сейчас",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 961,
+    "ru": "Рекорд",
+    "files": [
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 962,
+    "ru": "Рекорд:",
+    "files": [
+      "city-passport-ui.ts"
+    ]
+  },
+  {
+    "i": 963,
+    "ru": "Репутация контрактов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 964,
+    "ru": "Репутация мастера",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 965,
+    "ru": "Репутация мегаполиса",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 966,
+    "ru": "Репутация района",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 967,
+    "ru": "Репутация сети",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 968,
+    "ru": "Ретранслятор",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 969,
+    "ru": "Ритм",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 970,
+    "ru": "Ритм города",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 971,
+    "ru": "Ритм импульсов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 972,
+    "ru": "Ритм мастера",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 973,
+    "ru": "Ритм службы",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 974,
+    "ru": "Ритм терминалов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 975,
+    "ru": "Ритм франшизы",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 976,
+    "ru": "Ритм центра",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 977,
+    "ru": "Роботизированный пост",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 978,
+    "ru": "Рост репутации",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 979,
+    "ru": "рубли, обычное дерево, гаражи и машины в них, доступ к районам, их уровни и счётчики главы.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 980,
+    "ru": "с",
+    "files": [
+      "city-challenges-ui.ts",
+      "city-garage-ui.ts",
+      "city-main.ts",
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 981,
+    "ru": "с, доступ к районам, их уровни и счётчики главы.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 982,
+    "ru": "с.",
+    "files": [
+      "city-main.ts",
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 983,
+    "ru": "Самолёт",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 984,
+    "ru": "Самостоятельная смена",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 985,
+    "ru": "Самостоятельный экипаж",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 986,
+    "ru": "Сборка",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 987,
+    "ru": "Сборка изменена. Её протоколы восстановлены.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 988,
+    "ru": "Сборка фиксирована. Деньги, уровни и мастерство города сохраняются.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 989,
+    "ru": "Сборку сети можно менять после смены.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 990,
+    "ru": "СБРАСЫВАЕТСЯ ПРИ ПРЕСТИЖЕ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 991,
+    "ru": "Сбрасываются:",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 992,
+    "ru": "Сбросятся",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 993,
+    "ru": "сверху",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 994,
+    "ru": "Свободная полоса",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 995,
+    "ru": "Свободно",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 996,
+    "ru": "Своя улица",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 997,
+    "ru": "Связанные посты",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 998,
+    "ru": "Связанные узлы",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 999,
+    "ru": "Связь районов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1000,
+    "ru": "Связь служб",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1001,
+    "ru": "Связь терминалов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1002,
+    "ru": "Связь экипажей",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1003,
+    "ru": "Сделай",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1004,
+    "ru": "Сейчас за обслуживание",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1005,
+    "ru": "сек",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1006,
+    "ru": "Секторы",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1007,
+    "ru": "секунд",
+    "files": [
+      "city-main.ts",
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 1008,
+    "ru": "СЕКУНД",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1009,
+    "ru": "секунд.",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 1010,
+    "ru": "секунд. Фиксированная сборка. Твой город сохраняется.",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 1011,
+    "ru": "секунда к смене",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1012,
+    "ru": "секунда лимита сверхурочных",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1013,
+    "ru": "секунда стартовой смены",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1014,
+    "ru": "секунды за 10 попаданий",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1015,
+    "ru": "секунды за завершение",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1016,
+    "ru": "секунды за завершение; максимум +8 секунд",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1017,
+    "ru": "секунды за завершённую цель",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1018,
+    "ru": "секунды за завершённый заказ",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1019,
+    "ru": "секунды за каждые 10 попаданий",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1020,
+    "ru": "секунды к пределу дополнительного времени",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1021,
+    "ru": "секунды к смене",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1022,
+    "ru": "секунды лимита сверхурочных",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1023,
+    "ru": "секунды на обслуживание каждой машины.",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 1024,
+    "ru": "секунды предела сверхурочных",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1025,
+    "ru": "секунды присутствия транспорта",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1026,
+    "ru": "сервис",
+    "files": [
+      "city-challenges.ts"
+    ]
+  },
+  {
+    "i": 1027,
+    "ru": "Сервис до конца",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1028,
+    "ru": "Сервисная бригада",
+    "files": [
+      "city-special.ts"
+    ]
+  },
+  {
+    "i": 1029,
+    "ru": "Сервисная гарантия",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1030,
+    "ru": "Сервисная зона",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1031,
+    "ru": "Сервисная орбита",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1032,
+    "ru": "Сервисная сеть",
+    "files": [
+      "city-projects.ts"
+    ]
+  },
+  {
+    "i": 1033,
+    "ru": "Сервисная франшиза",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1034,
+    "ru": "Сервисная эстафета",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1035,
+    "ru": "Сервисные бригады",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 1036,
+    "ru": "Сервисный дрон",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1037,
+    "ru": "Сервисный каскад",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1038,
+    "ru": "Сервисный пост",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1039,
+    "ru": "Сервисный ритм",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1040,
+    "ru": "Серия заказов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1041,
+    "ru": "Сеть автосервиса",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1042,
+    "ru": "Сеть бригад",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 1043,
+    "ru": "Сеть договоров",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1044,
+    "ru": "Сеть доставок",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1045,
+    "ru": "Сеть охвата",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1046,
+    "ru": "Сеть регионов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1047,
+    "ru": "Сила",
+    "files": [
+      "city-catalog.ts",
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1048,
+    "ru": "Сила клика",
+    "files": [
+      "city-catalog.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1049,
+    "ru": "Сила сейчас",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 1050,
+    "ru": "Силовой привод",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1051,
+    "ru": "силы в конце смены",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1052,
+    "ru": "силы в начале смены",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1053,
+    "ru": "силы в первые 3 секунды",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1054,
+    "ru": "силы в первые 3 секунды смены",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1055,
+    "ru": "силы в последние 3 секунды",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1056,
+    "ru": "силы дрона",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1057,
+    "ru": "силы за завершённый заказ; до 10 заказов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1058,
+    "ru": "силы за ступень серии",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1059,
+    "ru": "силы за ступень серии из 5 попаданий",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1060,
+    "ru": "силы клика",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts",
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 1061,
+    "ru": "силы клика за ранг",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 1062,
+    "ru": "силы клика при попадании по нескольким целям",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1063,
+    "ru": "силы массового попадания",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1064,
+    "ru": "силы по группе. Массовая сборка: +10% оплаты за две готовые цели одним прямым кликом",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1065,
+    "ru": "силы повторного клика по той же цели",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1066,
+    "ru": "силы при массовом попадании",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1067,
+    "ru": "силы против целей с полной работой",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1068,
+    "ru": "силы точного попадания",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1069,
+    "ru": "силы точных кликов. Точная сборка: +20% оплаты финиша третьим точным кликом",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1070,
+    "ru": "силы цепи",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1071,
+    "ru": "силы цепного попадания",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1072,
+    "ru": "Сильная франшиза",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1073,
+    "ru": "Система дронов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1074,
+    "ru": "Скачать сохранения",
+    "files": [
+      "city-recovery-ui.ts"
+    ]
+  },
+  {
+    "i": 1075,
+    "ru": "Скидка:",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 1076,
+    "ru": "скорости · +",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 1077,
+    "ru": "скорости транспорта и +6% оплаты заказов",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1078,
+    "ru": "скорости транспорта и +9% оплаты заказов",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1079,
+    "ru": "Скоростная полоса",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1080,
+    "ru": "Скоростной тариф",
+    "files": [
+      "city-main.ts",
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1081,
+    "ru": "скоростной тариф: ×",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 1082,
+    "ru": "Скоростной терминал",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1083,
+    "ru": "Скоростные маршруты",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1084,
+    "ru": "Скорость движения",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1085,
+    "ru": "Слаженная команда",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1086,
+    "ru": "слева",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1087,
+    "ru": "Следующая глава требует больше заработка. Обязательного ожидания нет. Прочность и цены глубоких навыков растут. Базовая оплата увеличивается на 14% за главу.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1088,
+    "ru": "Следующая глава: +8% франшизы и новая сборка города",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 1089,
+    "ru": "Следующая награда",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 1090,
+    "ru": "Следующая смена",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1091,
+    "ru": "Следующее открытие: контракты",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 1092,
+    "ru": "Следующее открытие: три сборки",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 1093,
+    "ru": "Следующий бонус позже",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1094,
+    "ru": "Следующий престиж: +24 постоянных узла, колонны и испытание диспетчера",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 1095,
+    "ru": "Следующий престиж: +57 обычных, +24 постоянных узла и первые испытания служб",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 1096,
+    "ru": "Следующий престиж: +57 обычных, первые 48 постоянных узлов и особые рейсы",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 1097,
+    "ru": "Следующий престиж: ценный груз и городской экзамен",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 1098,
+    "ru": "Следующий шаг — усиление",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 1099,
+    "ru": "Слот",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 1100,
+    "ru": "Слот освобождён.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1101,
+    "ru": "Служба порядка",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 1102,
+    "ru": "смен",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1103,
+    "ru": "смен ·",
+    "files": [
+      "city-recovery-ui.ts"
+    ]
+  },
+  {
+    "i": 1104,
+    "ru": "смен · глава",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1105,
+    "ru": "Смена",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1106,
+    "ru": "Смена → улучшение → новая смена",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 1107,
+    "ru": "СМЕНА ЗАВЕРШЕНА",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 1108,
+    "ru": "Смена завода",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 1109,
+    "ru": "Смена идёт",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1110,
+    "ru": "Смена на паузе",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1111,
+    "ru": "Смена по плану",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1112,
+    "ru": "Смена с прежней сборкой",
+    "files": [
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 1113,
+    "ru": "Сменить сборку",
+    "files": [
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 1114,
+    "ru": "Смешанный автопарк",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1115,
+    "ru": "Сначала доведи заказ до конца",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 1116,
+    "ru": "Сначала связанные узлы",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1117,
+    "ru": "снизу",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1118,
+    "ru": "Соберём смену получше",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 1119,
+    "ru": "Совместная работа",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1120,
+    "ru": "Согласованный сервис",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1121,
+    "ru": "Соседние регионы",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1122,
+    "ru": "соседних целей",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1123,
+    "ru": "соседняя цель получает 40% работы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1124,
+    "ru": "Сохранение изменилось в другой вкладке. Обнови страницу перед восстановлением.",
+    "files": [
+      "city-recovery.ts"
+    ]
+  },
+  {
+    "i": 1125,
+    "ru": "Сохранение изменилось в другой вкладке. Обнови страницу.",
+    "files": [
+      "city-recovery.ts"
+    ]
+  },
+  {
+    "i": 1126,
+    "ru": "СОХРАНЕНИЯ",
+    "files": [
+      "city-recovery-ui.ts"
+    ]
+  },
+  {
+    "i": 1127,
+    "ru": "Сохранено на устройстве · облако повторим при подключении",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1128,
+    "ru": "Сохранено на устройстве · портал пока недоступен",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1129,
+    "ru": "Сохраняется после престижа.",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 1130,
+    "ru": "Сохраняется при каждом престиже.",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1131,
+    "ru": "Сохраняются:",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1132,
+    "ru": "Союз бригад",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1133,
+    "ru": "Специализация",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1134,
+    "ru": "Специалист",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1135,
+    "ru": "справа",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1136,
+    "ru": "Сразу добавляет новую цель после каждого третьего завершения",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1137,
+    "ru": "Стабильные маршруты",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1138,
+    "ru": "Стандарт обслуживания",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1139,
+    "ru": "Стандартное",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 1140,
+    "ru": "Стандарты сервиса",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 1141,
+    "ru": "Стандарты сети",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1142,
+    "ru": "Стандарты, маршрутизация, бригады, академия, дизельный альянс, заводские правила и ритм службы. Протоколы изучаются за лицензии районов; ограниченные слоты позволяют собирать разные сочетания.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 1143,
+    "ru": "станет сильнее.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1144,
+    "ru": "стартовая цепная цель",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1145,
+    "ru": "стартового дохода",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1146,
+    "ru": "стартовой автоматической работы",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1147,
+    "ru": "стартовой оплаты",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1148,
+    "ru": "стартовой силы",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1149,
+    "ru": "стартовые цели",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1150,
+    "ru": "Стиль игры",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 1151,
+    "ru": "Стоимость:",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1152,
+    "ru": "Такси",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 1153,
+    "ru": "Тариф района",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1154,
+    "ru": "Тарифная сеть",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1155,
+    "ru": "Тарифная экспертиза",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1156,
+    "ru": "Твой гаражный парк.",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 1157,
+    "ru": "Твой город",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1158,
+    "ru": "Твой заказ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1159,
+    "ru": "Твой следующий большой шаг",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 1160,
+    "ru": "Твоя первая смена",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 1161,
+    "ru": "ТВОЯ СБОРКА",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1162,
+    "ru": "Текущая выплата учитывает уровень карты, мастерство и улучшения. Доплаты за редкость, точность и групповой клик начисляются отдельно.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1163,
+    "ru": "Текущие данные остаются на устройстве. Можно выбрать проверенную резервную копию. Она заменит текущий прогресс; исходные данные тоже будут сохранены отдельно.",
+    "files": [
+      "city-recovery-ui.ts"
+    ]
+  },
+  {
+    "i": 1164,
+    "ru": "Темп",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1165,
+    "ru": "Теперь попробуй сам",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 1166,
+    "ru": "Техника мастера",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1167,
+    "ru": "Технологии",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1168,
+    "ru": "Только точный",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1169,
+    "ru": "Точная автоматика",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1170,
+    "ru": "Точная бригада",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1171,
+    "ru": "Точная дозировка",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1172,
+    "ru": "Точная рука",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 1173,
+    "ru": "Точная серия",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1174,
+    "ru": "точно",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1175,
+    "ru": "Точное расписание",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1176,
+    "ru": "Точность",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1177,
+    "ru": "Точность посадки",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 1178,
+    "ru": "Точный договор",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1179,
+    "ru": "Точный залив",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1180,
+    "ru": "Точный импульс",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 1181,
+    "ru": "Точный импульс · двойная работа",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1182,
+    "ru": "Точный прогноз",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 1183,
+    "ru": "Точный расчёт",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1184,
+    "ru": "Точный сервис",
+    "files": [
+      "city-challenges-ui.ts",
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 1185,
+    "ru": "Точный сервис: удерживай одну цель, каждое третье точное попадание сильнее. Массовое обслуживание: накрывай три цели одним кругом. Автоматизация: кликом назначай цель бригаде. Меняй сборку бесплатно между сменами.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 1186,
+    "ru": "Точный старт",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1187,
+    "ru": "Точный финиш",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 1188,
+    "ru": "точных VIP",
+    "files": [
+      "city-challenges.ts"
+    ]
+  },
+  {
+    "i": 1189,
+    "ru": "Транспорт",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1190,
+    "ru": "транспорта в начале смены",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1191,
+    "ru": "Третий контур",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1192,
+    "ru": "Третий слот",
+    "files": [
+      "city-network-ui.ts",
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 1193,
+    "ru": "Третья команда",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1194,
+    "ru": "Три VIP: не менее половины работы по каждому — в центре корпуса.",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 1195,
+    "ru": "трлн",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 1196,
+    "ru": "Турбонасос",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1197,
+    "ru": "тыс.",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 1198,
+    "ru": "Тяжёлая логистика",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1199,
+    "ru": "Тяжёлая техника",
+    "files": [
+      "city-catalog.ts",
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 1200,
+    "ru": "Тяжёлое руление по воздушному коридору",
+    "files": [
+      "city-motion.ts"
+    ]
+  },
+  {
+    "i": 1201,
+    "ru": "Тяжёлые цели: +",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 1202,
+    "ru": "Тяжёлый оператор",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1203,
+    "ru": "Тяжёлый привод",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1204,
+    "ru": "У каждого свой маршрут.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1205,
+    "ru": "У каждого транспорта свой маршрут",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1206,
+    "ru": "Убрать",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 1207,
+    "ru": "Убрать машину",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1208,
+    "ru": "Убрать машину из бокса?",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1209,
+    "ru": "Удерживай и веди круг вслед за машиной до полной шкалы.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1210,
+    "ru": "Удерживай и веди круг вслед за машиной: заправка даёт два попадания в секунду. Можно нажимать отдельно. Круг курсора — настоящая область попадания. Накрытые кузова получают работу; завершённый заказ приносит выплату и опыт. Сила сокращает число попаданий, радиус помогает обслуживать группы.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 1211,
+    "ru": "удерживай цель",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1212,
+    "ru": "Удерживай цель: третий точный клик сильнее.",
+    "files": [
+      "city-specialization-ui.ts"
+    ]
+  },
+  {
+    "i": 1213,
+    "ru": "Удобное окно",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1214,
+    "ru": "уже в кошельке.",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 1215,
+    "ru": "Уже в кошельке. Видео добавит ещё столько же.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1216,
+    "ru": "уже учтена",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 1217,
+    "ru": "узлов обычного дерева, гаражный парк с",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1218,
+    "ru": "Узловая экономика",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1219,
+    "ru": "Улучшение уже работает.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1220,
+    "ru": "УЛУЧШЕНИЙ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1221,
+    "ru": "Улучшения",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1222,
+    "ru": "Улучшить",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1223,
+    "ru": "Улучшить ·",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 1224,
+    "ru": "Улучшить заправку",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1225,
+    "ru": "Улучшить парк",
+    "files": [
+      "city-garage-ui.ts"
+    ]
+  },
+  {
+    "i": 1226,
+    "ru": "Умная маршрутизация",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 1227,
+    "ru": "Универсальная",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 1228,
+    "ru": "Управление арендаторами",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1229,
+    "ru": "Упрощённая заправка: без поворота канистры.",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1230,
+    "ru": "ур.",
+    "files": [
+      "city-network-ui.ts"
+    ]
+  },
+  {
+    "i": 1231,
+    "ru": "ур. ·",
+    "files": [
+      "city-simple-ui.ts"
+    ]
+  },
+  {
+    "i": 1232,
+    "ru": "ур. улучшения «",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1233,
+    "ru": "уровень",
+    "files": [
+      "city-core.ts",
+      "city-garage-ui.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1234,
+    "ru": "Уровень",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1235,
+    "ru": "Уровень 10 любого района открывает два слота и лицензии. Изучи протокол и отдельно поставь его в слот: купленный, но не назначенный протокол не работает. Набор сохраняется для каждой специализации. На уровне 20 появится третий слот.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 1236,
+    "ru": "Усиленная волна",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1237,
+    "ru": "Ускорение движения",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1238,
+    "ru": "Устойчивый ритм",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1239,
+    "ru": "Учебная цель стоит на месте · помощь с таймером даётся один раз",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 1240,
+    "ru": "Учебный заказ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1241,
+    "ru": "Федерация бригад",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1242,
+    "ru": "Федерация дронов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1243,
+    "ru": "Финальная доставка",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1244,
+    "ru": "Финальное ускорение",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1245,
+    "ru": "Финальный импульс",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1246,
+    "ru": "Финальный сервис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1247,
+    "ru": "Финальный стандарт",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1248,
+    "ru": "финиша своей сборкой",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1249,
+    "ru": "Финишер",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1250,
+    "ru": "Франшиза",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1251,
+    "ru": "ФРАНШИЗА / ГЛАВА",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 1252,
+    "ru": "Франшиза стала сильнее на 8%. Выбери проект следующей главы.",
+    "files": [
+      "city-core.ts"
+    ]
+  },
+  {
+    "i": 1253,
+    "ru": "Фургон",
+    "files": [
+      "city-transport.ts"
+    ]
+  },
+  {
+    "i": 1254,
+    "ru": "Характеристики сборки",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1255,
+    "ru": "Хорошая работа",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 1256,
+    "ru": "Хороший тариф",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1257,
+    "ru": "целей · +",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 1258,
+    "ru": "Целей помощника",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1259,
+    "ru": "ЦЕЛИ ВЫПОЛНЕНЫ",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 1260,
+    "ru": "Цели на поле · сохраняются после престижа",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1261,
+    "ru": "цели смены",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1262,
+    "ru": "цель будет обслуживаться быстрее. Полное дерево можно изучить позже.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  },
+  {
+    "i": 1263,
+    "ru": "цель в периодической волне",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1264,
+    "ru": "цель для помощника",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1265,
+    "ru": "цель помощника",
+    "files": [
+      "city-catalog.ts",
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1266,
+    "ru": "цель цепи",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1267,
+    "ru": "цель цепи за ранг",
+    "files": [
+      "city-logistics.ts"
+    ]
+  },
+  {
+    "i": 1268,
+    "ru": "цель цепи; общий предел 12",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1269,
+    "ru": "Ценный груз",
+    "files": [
+      "city-challenge-model.ts",
+      "city-special.ts"
+    ]
+  },
+  {
+    "i": 1270,
+    "ru": "ценных грузов",
+    "files": [
+      "city-challenges.ts"
+    ]
+  },
+  {
+    "i": 1271,
+    "ru": "Центр",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1272,
+    "ru": "Центр давления",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1273,
+    "ru": "Центральная бригада",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1274,
+    "ru": "Цепные цели",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1275,
+    "ru": "Цепь",
+    "files": [
+      "city-catalog.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1276,
+    "ru": "Цех без остановок",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 1277,
+    "ru": "Час пик",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1278,
+    "ru": "Частичный сервис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1279,
+    "ru": "Частичный сервис: +",
+    "files": [
+      "city-results-ui.ts"
+    ]
+  },
+  {
+    "i": 1280,
+    "ru": "Частые рейсы",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1281,
+    "ru": "черт.",
+    "files": [
+      "city-prestige-ui.ts",
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1282,
+    "ru": "чертежей",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1283,
+    "ru": "чертежей и перезапустить",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1284,
+    "ru": "Чертежей накоплено",
+    "files": [
+      "city-prestige-ui.ts"
+    ]
+  },
+  {
+    "i": 1285,
+    "ru": "чертежей?",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1286,
+    "ru": "Четыре раза заверши группой минимум два заказа за одну смену",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 1287,
+    "ru": "Чистая подача",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1288,
+    "ru": "Чистое небо",
+    "files": [
+      "city-passport.ts"
+    ]
+  },
+  {
+    "i": 1289,
+    "ru": "Чистый маршрут",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 1290,
+    "ru": "Что нужно изучить",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1291,
+    "ru": "Что улучшим?",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1292,
+    "ru": "шанс",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1293,
+    "ru": "шанс двойной работы помощника",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1294,
+    "ru": "Шанс крита",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1295,
+    "ru": "шанс критического клика",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1296,
+    "ru": "шанс особого рейса",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1297,
+    "ru": "шанс повторить работу клика",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1298,
+    "ru": "шанс цели с удвоенной работой и тройной оплатой",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1299,
+    "ru": "шанс эха",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1300,
+    "ru": "шанса двойной работы помощника",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1301,
+    "ru": "шанса критического попадания",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1302,
+    "ru": "шанса эха",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1303,
+    "ru": "Шесть приоритетных завершений бригадой. Максимум 16 ручных нажатий.",
+    "files": [
+      "city-challenge-model.ts"
+    ]
+  },
+  {
+    "i": 1304,
+    "ru": "Широкая сеть",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1305,
+    "ru": "Широкий взгляд",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1306,
+    "ru": "Широкий сервис",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1307,
+    "ru": "Школа диспетчеров",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1308,
+    "ru": "Школа маршрутов",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1309,
+    "ru": "Школа экипажей",
+    "files": [
+      "city-expansion-catalog.ts"
+    ]
+  },
+  {
+    "i": 1310,
+    "ru": "Экспресс-маршруты",
+    "files": [
+      "city-catalog.ts"
+    ]
+  },
+  {
+    "i": 1311,
+    "ru": "Эмблема меняет оформление службы на поле. На доход и силу не влияет.",
+    "files": [
+      "city-challenges-ui.ts"
+    ]
+  },
+  {
+    "i": 1312,
+    "ru": "Эта копия не прошла проверку. Выбери другую.",
+    "files": [
+      "city-recovery.ts"
+    ]
+  },
+  {
+    "i": 1313,
+    "ru": "Этот город",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1314,
+    "ru": "Эффект на пределе",
+    "files": [
+      "city-tree.ts"
+    ]
+  },
+  {
+    "i": 1315,
+    "ru": "Эффект сборки:",
+    "files": [
+      "city-upgrade-preview.ts"
+    ]
+  },
+  {
+    "i": 1316,
+    "ru": "ЭФФЕКТЫ СБОРКИ",
+    "files": [
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1317,
+    "ru": "Эхо",
+    "files": [
+      "city-catalog.ts",
+      "city-core.ts",
+      "city-main.ts"
+    ]
+  },
+  {
+    "i": 1318,
+    "ru": "Я Максим. Удерживай и веди круг вслед за машиной до полной шкалы — получишь деньги. Затем купим первое усиление.",
+    "files": [
+      "city-tutorial-ui.ts"
+    ]
+  }
+]

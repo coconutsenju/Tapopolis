@@ -1,0 +1,260 @@
+1|Aviation Service
+6|Automatic Work
+10|automatic work per rank
+19|Logistics Academy
+22|Refueling Animation
+23|Rent
+24|RENT / PASSIVE INCOME
+25|rent ×
+26|Rent continues while you are in menus.
+27|rent
+30|Airport
+31|Base Payout
+32|Base Work
+34|base payout
+35|Full Tank
+36|Keep It Going
+37|No Protocol
+41|Next Upgrade
+42|BAY
+44|Higher earnings mean a larger reward.
+45|More combinations of permanent effects
+48|Wide Coverage
+51|Rental bonus credited.
+52|Slot Bonus
+53|Video bonus credited.
+54|Video bonus: +
+55|Completion bonus for the area build.
+57|Priority bonus for the automation build.
+58|Finishing bonus for the precision build.
+60|build bonuses
+61|Build Bonuses
+62|The browser is blocking storage access. Allow this game to save data and try loading again.
+63|Crew
+64|Crew · complete
+65|Crew ×1.75 · interval ×0.8 · click ×0.8 · target priority for 6 seconds
+66|Your crew must complete 6 targets you mark in a single shift
+68|by crew ·
+69|Crews +30% ·
+70|Crews: +
+73|Refuel vehicles faster.
+80|Back to City
+81|Open the Upgrade Tree
+82|Wallet
+83|In the Circle
+84|IN YOUR BUILD
+85|in the next shift.
+86|The timer is paused during this lesson. Click near the marked vehicle: your circle must touch its body.
+87|in this chapter
+88|Back to Purchase
+90|The entire cursor circle performs work.
+92|Watch Ad · extra
+93|Video closed without a reward.
+94|Video is currently unavailable. You can keep playing.
+96|enabled.
+97|Enable Sound
+99|WATER
+100|AIR
+102|Services unlock through any district's level and stay unlocked after prestige.
+103|Sign In and Save Your City
+107|Let's Recover Your City.
+108|Restore: chapter
+109|East
+111|Shift Duration
+112|Shift duration:
+113|All bays are occupied. Select Replace on the vehicle you want to change.
+114|All Branches
+115|All nodes in this sector are unlocked
+116|All Upgrades
+117|All Upgrades and Tree
+118|All upgrades can be earned through gameplay.
+123|Sign in with Yandex to continue your city on other devices.
+124|Click a vehicle to assign your assistants to it.
+125|Choose a vehicle below
+126|Choose a vehicle: it will occupy
+127|Choose One Mode
+128|Choose an upgrade. It takes effect in your next shift.
+129|Choose one easy target and fill its gauge. Click power and specialist service will help; you can also return to an earlier district.
+130|Choose a vehicle and keep hitting it until its gauge is full. Completing the order earns money and experience.
+131|Choose how the fleet helps your build. Change roles for free between shifts.
+133|Choose Your Play Style
+134|Choose a sector. New parts of the tree unlock after prestige.
+135|Choose a Specialization Between Shifts
+136|play style selection
+137|Your selected specialization takes effect next shift.
+138|the selected bay
+139|Choose Vehicle
+140|Choose District
+141|Choose Specialization
+143|Trigger 6 precision bursts in a single shift
+144|Exit
+145|Disable Sound
+147|Complete
+148|Complete before the shift ends: +20% money
+149|Complete the goal to earn +20% payout and 3 experience
+151|Higher payout and durability.
+153|Your garages earned
+158|Chapter
+160|PRESTIGE
+161|City selected. Backup copies saved.
+162|Your city is ready for a new chapter
+163|Your City Awaits.
+164|Cloud City
+166|CITY INCREMENTAL
+170|City Port
+174|City Exam
+177|Ready · +
+178|Ready for a Shift
+179|Done
+180|Completed:
+181|Water Volume
+188|Freight Terminal
+189|FREIGHT
+190|Group ·
+191|Group Completion
+197|Two slots and 2 licenses for your first build
+199|Movement: ×
+202|This action failed save validation.
+203|Business District
+205|Franchise Tree
+206|Diesel Alliance
+209|Dispatcher
+211|Dispatch Office
+212|District Dispatch Office
+213|Dispatch Center
+214|Length
+219|Optional ×2 bonus. Experience and orders are unchanged. Shared reward interval:
+226|Extra features. Configure them between shifts.
+228|ROAD / WATER / AIR
+229|Delivery
+231|Lossless Delivery
+233|Reach level 3 in any district.
+234|Reach level 5 in any district.
+235|Available
+236|AVAILABLE
+237|Available at level
+238|All available upgrades are learned. Check the full tree or move to the next district.
+239|No validated backups are available yet. Download the original data to keep it for recovery.
+241|Total fleet income:
+242|Diversity income: +
+243|Income per Second
+245|Income does not grant district experience. Rental rating is based on the highest working district level and resets at prestige. Removing a vehicle does not refund its cost.
+247|Fleet income:
+254|Other Districts
+255|Other Upgrades
+256|Another Way to Grow
+257|hit
+261|Another Shift
+262|Waiting for a Tenant
+263|RAIL
+265|Railway Worker
+267|Rail Hub
+269|Residential District
+270|per type
+271|Completed orders earn you money.
+272|in a single shift
+273|per level.
+276|CHAPTERS COMPLETED
+277|completed
+278|Completed:
+279|Complete
+280|Complete 12 orders in one full shift
+281|Complete two convoys: all six marked vehicles.
+282|Complete the order: crews +30% for 6 seconds.
+283|Complete 4 orders with hits:
+284|Complete three deliveries: +25% of their total payout.
+285|Complete three cash transport orders.
+286|Complete This Order
+287|End Shift
+288|Factory Standards
+291|Order complete! Vehicles are moving now. Hold and move the circle after your chosen vehicle. A full gauge earns money and experience.
+292|orders
+293|orders
+294|orders ·
+295|orders · VIP
+296|orders, two VIPs and a service van. No more than one penalty.
+297|orders. Two patrols. No penalties.
+299|Locked
+300|Replacing a vehicle costs the price of the new one. The previous vehicle leaves without a refund.
+301|Replace
+302|Replace for
+303|occupied bays
+304|occupied bays · income between shifts
+305|West
+311|Refueling +
+312|Refueled
+313|Refuel → upgrade → earn more
+314|REFUEL AND EARN
+315|Focus on one vehicle: every third precise click is stronger.
+316|earned
+317|Fleet Earnings
+318|earnings
+319|Earnings credited.
+320|Earnings and Suggested Upgrades
+321|Your earnings are saved. Return to the results and buy the first power rank for 9 ₽. It increases work per hit from 1 to 1.5.
+322|Chapter Earnings
+323|Sound On
+324|Sound Off
+325|Sound and Help
+326|Menu Sounds
+328|and bonuses
+329|and a new contract
+330|Play at Your Own Pace.
+331|of
+332|Support changes take effect next shift.
+333|learned
+334|Learned
+335|Learn City Service, then Garage Fleet for 300 ₽. The garage branch offers bays, rental agreements and new vehicle classes.
+336|Learn a bonus, then select it in a slot below
+337|Learn
+344|Assistant Interval
+345|Arrival Interval
+347|CHALLENGE · 30 SECONDS
+348|Challenge Completed
+349|SERVICE CHALLENGE
+350|Service Challenges
+351|Base build without specialization
+353|look for a group
+356|Back to Challenges
+359|compared with the previous shift in this district
+362|Back to Shift
+365|Every
+370|Each prestige permanently boosts clicks, crews and base payout by 8%. These bonuses add together. Earn up to 24 blueprints per chapter for permanent upgrades.
+371|How Will Your City Work?
+372|How to Play
+373|How Does the Fleet Work?
+374|How Do You Prefer to Play?
+375|Which City Shall We Continue?
+379|map locked
+381|Touching a patrol with the circle sets your radius to 1 for five seconds.
+382|Cascade
+384|Qa
+387|Click · Upgrade · Next Shift
+388|Click ×1.25 · every third precise hit on one target deals double work · crews ×0.75
+389|clicks
+392|Delivery convoy: three marked vehicles, +25% for completing the entire group. Water, air and rail districts use local vessels, planes and trains.
+396|contract
+397|convoy contract
+398|The contract changes every shift. Rewards require a full shift; skipping a contract has no penalty.
+399|Contract: +
+403|Contracts
+406|Shift Contracts
+408|The copies differ. Both will be backed up on this device.
+409|A short introduction to a new feature
+413|Critical
+417|Buy Multiple Ranks
+418|Purchased
+421|Overtime Cap
+422|lic.
+423|Licenses: 2 at level 10 in each district, then 1 at levels 15, 20, 25, 30, 35 and 40. Reaching the same level after prestige does not grant licenses again. A protocol works only in an equipped slot.
+424|licenses
+425|licenses. Earn them through district levels.
+428|Logistics Terminal
+429|Best result:
+430|m
+434|Maxim
+435|Maxim — Dispatcher
+436|Maximum Rank
+437|Maximum Level
+438|Maximum +
+439|Maximum Unavailable

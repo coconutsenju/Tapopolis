@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {createCity,mapDevelopment} from '../src/city-core';
+import {CITY_KEY} from '../src/city-storage';
+const release=JSON.parse(fs.readFileSync('verification/quality-release.json','utf8'));
+const s=createCity();s.prestige.count=4;s.cash=s.campaignEarned='10000';s.tutorial.enabled=false;
+s.logistics.districtPeaks[0]=s.logistics.peakLevel=5;s.logistics.doctrine='area';
+s.skills.power=s.skills.duration=s.skills.reserve=3;
+while(mapDevelopment(s.mapExperience[0]).level<3)s.mapExperience[0]++;
+const url='/release/'+path.basename(release.directory)+'/index.html';
+fs.writeFileSync('work/special-static-review.html',`<!doctype html><html lang="ru"><meta charset="UTF-8"><title>Проверка архива</title><h1>Изолированная проверка статической сборки</h1><button data-event="0">VIP в архиве</button><button data-event="2">Патруль в архиве</button><button data-event="3">Сервис в архиве</button><button data-event="1">Инкассатор в архиве</button><button data-event="4">Колонна в архиве</button><script>if(location.port!=='5191')throw Error('QA origin only');for(const b of document.querySelectorAll('button'))b.onclick=()=>{const s=${JSON.stringify(s)};s.events.cycles[0]=Number(b.dataset.event);localStorage.setItem(${JSON.stringify(CITY_KEY)},JSON.stringify(s));location.href=${JSON.stringify(url)};};</script></html>`);
+console.log(url);

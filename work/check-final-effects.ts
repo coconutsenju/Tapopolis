@@ -1,0 +1,1 @@
+import fs from 'node:fs';import {effects} from '../src/city-core';const cp=JSON.parse(fs.readFileSync('verification/quality-calibration-checkpoint.json','utf8'));console.log(cp.states.map((s:any)=>effects(s).execute));

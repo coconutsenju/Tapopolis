@@ -1,0 +1,9 @@
+# Канистра, версия 2
+
+Создана встроенным ImageGen 9 октября 2026 года с `transparent_background: true`. Сохранённый игровой ассет: `public/art/fuel-can-realistic-v2.png`. Исходник: `C:/Users/user/.codex/generated_images/01a11c7c-5ffb-7813-899d-75e231a7f1b9/exec-6a27b2af-052c-46c3-8aa5-f17329c20ee1.png`.
+
+Промпт:
+
+> Use case: product-mockup. Asset type: single transparent sprite for a photorealistic city game, animated as a rigid object pouring fuel. Generate ONE realistic olive-green steel 20 litre jerrycan, upright, front/side orthographic profile, with believable modest thickness visible on the left, embossed diagonal X reinforcing ribs, rounded stamped steel seams, three-bar bridge handle on top, subtle paint wear, realistic soft metal reflections. At the UPPER RIGHT corner a short OPEN metal pouring neck points diagonally up-right at 45 degrees. The circular dark open mouth at the very tip must be clearly visible, no cap closing it, no long hose. Camera nearly straight-on, no perspective distortion, whole object centered with generous transparent margin around all edges. Body rectangular taller than wide, handle integrated and clearly separated from body by a hole. A polished realistic PBR product render, physically believable proportions, premium game asset with sharp silhouette readable small. No fuel, no stream, no ground, no detached objects, no hand, no text, no branding, no numbers, no labels, no watermark, no icon border. Actual transparent alpha background; no checkerboard baked in. Neutral soft upper-left light and restrained warm highlights matching an evening city. Important: can upright and mouth upper-right so rotation clockwise about handle by about 110 degrees makes mouth point down for pouring.
+
+Canvas использует неподвижные ориентиры исходного изображения: ручка `(545,175)`, центр открытого горлышка `(1056,135)`. Спрайт равномерно масштабируется, вращается вокруг ручки; струя вычисляется из той же матрицы поворота.

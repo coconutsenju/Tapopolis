@@ -1,0 +1,5 @@
+from pathlib import Path
+p=Path('src/city-balance.ts');s=p.read_text(encoding='utf-8').replace('automation:{manual:.8,automatic:1.6,','automation:{manual:.8,automatic:1.75,');p.write_text(s,encoding='utf-8')
+p=Path('src/city-core.ts');s=p.read_text(encoding='utf-8').replace('export interface Run{serviceRecord?', 'export interface Run{tuningVersion?:1;serviceRecord?').replace('s.run={serviceRecord:', 's.run={tuningVersion:1,serviceRecord:').replace("mode==='automation'?b.automation.automatic:1", "mode==='automation'?(s.run&&s.run.tuningVersion!==1?1.6:b.automation.automatic):1").replace('if(!validShiftService(r.serviceRecord)||', 'if((r.tuningVersion!==undefined&&r.tuningVersion!==1)||!validShiftService(r.serviceRecord)||');p.write_text(s,encoding='utf-8')
+p=Path('src/city-logistics.ts');s=p.read_text(encoding='utf-8').replace('Бригада ×1,6','Бригада ×1,75');p.write_text(s,encoding='utf-8')
+p=Path('tests/city-builds.test.ts');s=p.read_text(encoding='utf-8-sig').replace('autoPower,1.6','autoPower,1.75').replace('hp,before-1.6','hp,before-1.75').replace('hp,8.4','hp,8.25');p.write_text(s,encoding='utf-8')
